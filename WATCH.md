@@ -201,6 +201,19 @@ filter uses this field (missing → shown as Tulln area).
   finished area; Zwangsversteigerung unless the owner asks (category `auction`); Kaufanbot-liegt-vor republishes;
   builder packages where the house is not built yet ("Haus + Grundstück", Town & Country / Lagerhaus packages,
   "Grundstück aktuell noch unbebaut"). Pure Rohbau shells with a stated living area are kept (flagged as Rohbau).
+
+  Detection must use the full ad text (description + attributes), not only the search-card
+  title: VIE43 slipped through because the willhaben title did not mention the lease
+  ("gehört dem Stift Klosterneuburg", "Pacht-Vertrag", "Kündigungsverzicht"). Shared helper:
+  `listing_filters.py` (`hard_exclusion_reason`, `card_exclusion_reason`, `tenancy_reason`) —
+  used by `portal_detail.py`, `scrape_sources.py` and `match_and_liveness.py`. After a detail
+  fetch, run `hard_exclusion_reason` on the description before adding a row. Catch at least:
+  Pacht / verpachtet (as land lease) / Pachtvertrag / Pacht-Vertrag / Pachtzins / Pachtgrund;
+  "Grund gehört dem Stift / der Kirche / der Gemeinde"; Baurecht / Baurechtszins / Baurechtsgrund;
+  Superädifikat; "Grundstück nicht im Kaufpreis". Do **not** treat as a land lease: "Anpachtung"
+  of a neighbouring field, a parking-only Pacht plot next to an owned house, "keine Pacht" /
+  "Eigengrund", planning-law "baurechtlich(e Bestimmungen/Prüfung)", or boilerplate
+  "Miet- oder Pachtvertrag mit einem verbundenen Unternehmen".
 - Check every listing pin against its town: on 2026-10-08 one Groß-Schweinbarth ad (MF50) was pinned in Vienna; if the
   pin is > 6 km from the town centroid use the centroid (`location_precision: town_centroid_nominatim`).
 - **Rooms**: 4+ rooms is the requirement for recommendations. Still track 3-room homes (the scorer subtracts 25);
@@ -220,7 +233,7 @@ filter uses this field (missing → shown as Tulln area).
 - **New-build projects** with many identical units: one row per project (cheapest unit that fits), other unit adids
   in `notes`; add the other adids to the skip list so they do not come back as "new". Near-dup will also catch
   same-pin / same-m² / same-price siblings (e.g. MF169 vs MF128).
-- When an excluded ad is seen, add it to `skip_adids.json` with the reason so later runs stay quiet about it.
+- When an excluded ad is seen, add it to `skip_adids.json` (willhaben adid → reason) and, for other portals, `source_skip.json` (URL → reason) so later runs stay quiet about it. If the house is already a tracked row, also set `listing_status: disappeared`, `disappeared_date` (today), `change_flags: excluded` and append the reason to `notes`. Do not reactivate a skip-listed or excluded row just because the ad is still live.
 
 ## IDs and categories
 
