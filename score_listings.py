@@ -6,21 +6,28 @@ after stamp_first_seen.py. The whole set is rescored on every commit so the
 All renovation and operating numbers are ESTIMATES from rules of thumb
 (Austria 2026), not quotes. Unknown rooms/garden/cellar score conservatively.
 
-Weights (max points, sum 100; 2026-10-17: move-in readiness added, others scaled ~x0.86):
-  cost 39     effective cost = all-in price + renovation midpoint + 10 years of
-              operating costs (BK + heating). <= EUR 420k -> 39, >= EUR 700k -> 0, linear.
-  commute 21  PT to the 8th district 13 (<=55 min full, >=110 min zero)
-              car to the 21st district 8 (<=20 min full, >=55 min zero)
-  ready 14    move-in readiness (see readiness()): ready/new/renovated 100%, minor updates 75%,
-              belagsfertig 50%, renovation needed 20%, full gut (Kernsanierung, Abriss, Rohbau,
-              Bastlerhit, 'stark/komplett sanierungsbeduerftig') 0% plus a -8 penalty;
+Weights (max points, sum 100; 2026-10-17: move-in readiness added, others scaled ~x0.86;
+2026-12-07: owner prefers houses needing little renovation -> move-in readiness 14 -> 25 (~1.8x),
+all other components scaled x0.872, full-gut penalty -8 -> -12, and the renovation estimate counts
+x1.5 inside the cost component of the score only (displayed renovation/total-cost estimates unchanged)):
+  cost 34     effective cost = all-in price + 1.5 x renovation midpoint + 10 years of
+              operating costs (BK + heating). <= EUR 420k -> 34, >= EUR 700k -> 0, linear.
+  commute 18.3  PT to the 8th district 11.3 (<=55 min full, >=110 min zero)
+              car to the 21st district 7 (<=20 min full, >=55 min zero)
+  ready 25    move-in readiness (see readiness()): ready/new/renovated 100%, minor updates 75%,
+              belagsfertig 45%, condition unknown 35%, partial renovation 30%, renovation needed 10%,
+              full gut (Kernsanierung, Abriss, Rohbau, Bastlerhit, 'stark/komplett
+              sanierungsbeduerftig') 0% plus a -12 penalty;
               a Generalsanierung already done counts as renovated
-  space 15    living m2 7 (<=90 zero, >=150 full); estimated garden 8
+  space 13.1  living m2 6.1 (<=90 zero, >=150 full); estimated garden 7
               (plot - footprint; footprint ~ 60% of living m2; <=100 zero, >=600 full)
-  storage 4   cellar named 4; other storage only (Dachboden, Abstellraum, Schuppen, Garage) 2
-  5th room 4  rooms >= 5
-  sauna 3
-Penalties: rooms < 4 -> -25; rooms unknown -> -8; not a family-home type -> -15; full gut -8.
+  storage 3.5 cellar named 3.5; other storage only (Dachboden, Abstellraum, Schuppen, Garage) 1.7
+  5th room 3.5  rooms >= 5
+  sauna 2.6
+Penalties: rooms < 4 -> -25; rooms unknown -> -8; not a family-home type -> -15; full gut -12.
+Condition-keyword fixes (2026-12-07): willhaben's "Bautyp Neubau" field is not a condition, so it no
+  longer counts as move-in ready; "sehr gut" only counts when it describes the condition (Zustand
+  sehr gut/gut, sehr guter Zustand), not e.g. "sehr gute Infrastruktur".
 
 Renovation rule of thumb (EUR per m2 living area, estimate):
   schluesselfertig / turnkey                0 - 10k flat (minor works); 250 - 450 /m2 if the
@@ -43,7 +50,8 @@ Operating costs (estimate): BK from the listing if given, else EUR 150/month ass
   (HWB from class midpoint if only the letter is known, 180 if unknown) after
   renovation-free state; EUR 0.12/kWh for gas/oil/pellets/district/unknown,
   EUR 0.07/kWh for heat pumps (electricity / COP ~3.5).
-Labels: Highly recommended = rooms >= 4, family home, not a full gut, total-cost midpoint <= EUR 510k,
+Labels: Highly recommended = rooms >= 4, family home, not a full gut, not renovation-needed and not
+  condition-unknown (2026-12-07), total-cost midpoint <= EUR 510k,
   PT <= 80 min or car <= 40 min, ranked by score, score >= 50, at most 8.
   If fewer than 3 qualify, the total-cost cap is relaxed in 20k steps up to 550k.
   Worth a look = score >= 55 (not HR). Not recommended = rest.
@@ -61,8 +69,16 @@ FIELDS = ["fit_score", "fit_label", "fit_components", "rooms_ok", "rec_summary",
           "rec_weaknesses", "rec_opportunities", "reno_estimate_low", "reno_estimate_high",
           "total_cost_low", "total_cost_high", "operating_monthly_est", "operating_note",
           "has_cellar", "garden_est_m2", "move_in_readiness", "move_in_note", "fit_scored_at"]
-MAX = {"cost": 39, "pt": 13, "drive": 8, "ready": 14, "living": 7, "garden": 8, "storage": 4, "room5": 4, "sauna": 3}
-GUT_PENALTY = -8
+MAX = {"cost": 34, "pt": 11.3, "drive": 7, "ready": 25, "living": 6.1, "garden": 7, "storage": 3.5, "room5": 3.5, "sauna": 2.6}
+GUT_PENALTY = -12
+# 2026-12-07: share of MAX['ready'] per readiness level (before: ready 1.0, minor .75, belagsfertig .5,
+# partial .45, renovation .2, gut 0; "unknown" = level inferred only from year built / energy class)
+READY_FRAC = {"ready": 1.0, "minor": 0.75, "belagsfertig": 0.45, "unknown": 0.35, "partial": 0.30,
+              "renovation": 0.10, "gut": 0.0}
+# 2026-12-07: the renovation estimate weighs 1.5x inside the *score's* cost component (not in the displayed estimates)
+RENO_COST_MULT = 1.5
+# readiness levels that can never be "Highly recommended"
+HR_EXCLUDED_READINESS = {"gut", "renovation", "unknown"}
 
 def lin(v, lo, hi, pts, invert=False):
     if v is None:
@@ -170,9 +186,11 @@ RENO_RE = re.compile(r"sanierungsbed|renovierungsbed|sanierungsfall|modernisieru
                      r"zum sanieren|sanierungsobjekt|renovierungsobjekt")
 MINOR_RE = re.compile(r"neuer anstrich|ausmalen|kosmetisch|leichte(n)? renovierung|kleinere(n)? (arbeiten|renovierung)|"
                       r"bad (und|&) küche (erneuern|modernisieren)|küche (erneuern|modernisieren)|bad (erneuern|modernisieren)|"
-                      r"gepflegt|guter zustand|gutem zustand|sehr gut")
+                      r"gepflegt|guter zustand|gutem zustand|sehr gut/gut|sehr gute[nmr]? zustand")
+# 2026-12-07: "neubau" removed - in archived willhaben pages it is the "Bautyp Neubau" field, not a condition
 READY_RE = re.compile(r"neuwertig|erstbezug|schlüsselfertig|schluesselfertig|bezugsfertig|sofort beziehbar|"
-                      r"bezugsbereit|einzugsbereit|neubau|saniert|renoviert|modernisiert|top[- ]zustand|neu errichtet")
+                      r"bezugsbereit|einzugsbereit|saniert|renoviert|modernisiert|top[- ]zustand|neu errichtet")
+ZUSTAND_GOOD_RE = re.compile(r"zustand (sehr gut/gut|gut)\b")
 
 def readiness(p, text, reno_lo, reno_hi):
     """Move-in readiness level -> (level, fraction of MAX['ready'], short reason).
@@ -191,7 +209,7 @@ def readiness(p, text, reno_lo, reno_hi):
         return "gut", 0.0, g
     if fs.startswith("sanierungsbed"):
         return "renovation", 0.2, "listing: renovation needed"
-    if fs in ("schluesselfertig", "bezugsfertig"):
+    if fs in ("schluesselfertig", "bezugsfertig", "move_in_ready"):
         if re.search(r"\broh\b|fertigstellen|nicht fertig", cn):
             return "belagsfertig", 0.5, "turnkey in part, parts unfinished"
         return "ready", 1.0, fs.replace("ue", "ü")
@@ -200,17 +218,32 @@ def readiness(p, text, reno_lo, reno_hi):
     rm = RENO_RE.search(t)
     if rm:
         return "renovation", 0.2, rm.group()
-    rd = READY_RE.search(cn) or READY_RE.search(t)
+    rd = ready_keyword(cn) or ready_keyword(t)
     if yb and yb >= 2010 or cls in ("A++", "A+", "A", "B"):
         return "ready", 1.0, f"built {yb}" if yb and yb >= 2010 else f"HWB {cls}"
     if rd and mid_m2 < 450:
-        return "ready", 1.0, rd.group()
+        return "ready", 1.0, rd
+    zg = ZUSTAND_GOOD_RE.search(t)
     mm = MINOR_RE.search(t)
-    if mid_m2 <= 200 or (mm and mid_m2 < 450):
-        return "minor", 0.75, (mm.group() if mm else "renovation est. ≤ €200/m²")
+    if mid_m2 < 450 and (zg or mm):
+        return "minor", 0.75, "willhaben Zustand sehr gut/gut" if zg else mm.group()
+    if rd:
+        # says renovated/ready, but year/energy-based estimate is high (>= €450/m²): conflicting -> cautious
+        return "unknown", 0.35, f"'{rd}' stated, but est. renovation ~€{round(mid_m2)}/m² (year/energy based)"
     if mid_m2 <= 500:
-        return "partial", 0.45, f"est. renovation ~€{round(mid_m2)}/m² (year/energy based)"
-    return "renovation", 0.2, f"est. renovation ~€{round(mid_m2)}/m² (old/poor energy)"
+        return "unknown", 0.35, f"condition not stated (est. renovation ~€{round(mid_m2)}/m², year/energy based)"
+    return "renovation", 0.2, f"est. renovation ~€{round(mid_m2)}/m² (old/poor energy; condition not stated)"
+
+NEG_SANIERT_RE = re.compile(r"(nicht|kaum|wenig|unsaniert)\s+(thermisch\s+)?$|teil-?$")
+
+def ready_keyword(text):
+    """First READY_RE hit that is not negated ("nicht saniert", "teilsaniert")."""
+    for m in READY_RE.finditer(text):
+        before = text[max(0, m.start() - 25):m.start()]
+        if m.group() in ("saniert", "renoviert", "modernisiert") and NEG_SANIERT_RE.search(before):
+            continue
+        return m.group()
+    return None
 
 def operating(p):
     m2 = p.get("living_m2") or 120
@@ -241,9 +274,11 @@ def score_one(p):
     allin = p.get("all_in_price_eur") or (p.get("price_eur") or 0) * 1.1
     tlo, thi = int(allin + lo), int(allin + hi)
     op, opnote = operating(p)
-    eff = (tlo + thi) / 2 + op * 120
+    reno_mid = (lo + hi) / 2
+    eff = allin + reno_mid + op * 120                      # displayed-style effective cost (unchanged)
+    eff_score = allin + reno_mid * RENO_COST_MULT + op * 120  # score only: renovation weighs 1.5x (2026-12-07)
     comp = {}
-    comp["cost"] = lin(eff, 420000, 700000, MAX["cost"], invert=True)
+    comp["cost"] = lin(eff_score, 420000, 700000, MAX["cost"], invert=True)
     pt, dr = p.get("pt_lange_gasse_min"), p.get("drive_anton_boeck_min")
     comp["pt"] = lin(pt, 55, 110, MAX["pt"], invert=True) if pt is not None else round(MAX["pt"] * 0.3, 1)
     comp["drive"] = lin(dr, 20, 55, MAX["drive"], invert=True) if dr is not None else round(MAX["drive"] * 0.3, 1)
@@ -257,9 +292,9 @@ def score_one(p):
         garden = max(0, int(plot - (lm or 120) * 0.6))
     comp["garden"] = lin(garden, 100, 600, MAX["garden"]) if garden is not None else 1.0
     c = cellar(text)
-    comp["storage"] = {"yes": MAX["storage"], "storage": 2}.get(c, 0)
+    comp["storage"] = {"yes": MAX["storage"], "storage": round(MAX["storage"] / 2, 1)}.get(c, 0)
     rlev, rfrac, rwhy = readiness(p, text, lo, hi)
-    comp["ready"] = round(MAX["ready"] * rfrac, 1)
+    comp["ready"] = round(MAX["ready"] * READY_FRAC.get(rlev, rfrac), 1)
     comp["room5"] = MAX["room5"] if rooms and rooms >= 5 else 0
     comp["sauna"] = MAX["sauna"] if p.get("has_sauna") else 0
     pen = 0
@@ -303,6 +338,7 @@ def score_one(p):
     elif rlev == "renovation": W.append(f"Renovation needed before moving in ({rwhy})")
     elif rlev == "gut": W.append(f"Full gut / complete renovation ({rwhy}): long and costly before moving in")
     elif rlev == "belagsfertig": W.append("Belagsfertig: floors, doors and fittings still to do")
+    elif rlev == "unknown": W.append(f"Condition not stated — treated cautiously ({rwhy})")
     if "Oil" in str(p.get("heating_tech") or ""): W.append("Oil heating: replacement expected")
     if p.get("seller_type") == "private": O.append("Private seller: no buyer commission")
     if p.get("price_change_eur") is not None and p["price_change_eur"] < 0:
@@ -334,7 +370,7 @@ def label_all(arr):
         mid = (r["total_cost_low"] + r["total_cost_high"]) / 2
         com = (r["_pt"] is not None and r["_pt"] <= 80) or (r["_dr"] is not None and r["_dr"] <= 40)
         return (r["rooms_ok"] is True and r["_family"] and mid <= cap and com and r["fit_score"] >= 50
-                and r["move_in_readiness"] != "gut")
+                and r["move_in_readiness"] not in HR_EXCLUDED_READINESS)
     cap = 510000
     while True:
         hr = sorted([i for i, r in res.items() if eligible(r, cap)], key=lambda i: -res[i]["fit_score"])[:8]

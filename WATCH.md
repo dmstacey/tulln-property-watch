@@ -280,10 +280,24 @@ git push origin main
   `score_listings.py` (family-fit score/label for every active row, written into index.html, dashboard.html and both
   json/csv copies) and stages the results. Do not run these by hand or undo their edits; check afterwards that every
   new row has `fit_score` and `image`. "Highly recommended" = top 8 eligible rows across **all** regions (4+ rooms,
-  family type, not a full gut (`move_in_readiness != "gut"`), total-cost midpoint ≤ €510k, PT ≤ 80 min or car ≤ 40 min, score ≥ 50); mention in the digest when the set
-  changes. Since 2026-10-17 the score includes **move-in readiness (14 pts)**; when adding rows, put condition words from
-  the listing (saniert, neuwertig, Erstbezug, sanierungsbedürftig, Kernsanierung, Abriss, Rohbau…) into `condition_note`
-  so the scorer can see them.
+  family type, not a full gut, not renovation-needed and not condition-unknown
+  (`move_in_readiness` not in `gut`, `renovation`, `unknown`), total-cost midpoint ≤ €510k, PT ≤ 80 min or car ≤ 40 min, score ≥ 50); mention in the digest when the set
+  changes. Since 2026-10-17 the score includes move-in readiness; **since 2026-12-07 move-in readiness weighs 25 pts (was 14)**,
+  because the owner prefers houses that need little renovation to become liveable. The other components were scaled ×0.872 so the
+  maximum stays 100: cost 34 (was 39), commute 18.3 (PT 11.3 + car 7), space 13.1 (living 6.1 + garden 7), storage 3.5, 5th room 3.5,
+  sauna 2.6. Share of the 25 readiness points: ready/new/renovated/schlüsselfertig/bezugsfertig 100% (25) · minor updates 75% (~18.8) ·
+  belagsfertig 45% (~11.3) · **condition unknown 35% (~8.8, cautious)** · partial 30% (7.5) · renovation needed 10% (2.5) · full gut 0
+  plus a **−12 penalty (was −8)**. The renovation-estimate midpoint also counts **×1.5 inside the score's cost component only**;
+  the displayed renovation and total-cost estimates are unchanged. A new readiness level `unknown` = no condition stated anywhere
+  (finish status, condition note, description); if the year/energy estimate says old/poor (≥ €500/m²) it stays `renovation`.
+  Keyword fixes: willhaben's "Bautyp Neubau" field is no longer read as move-in ready; "sehr gut" only counts as a condition phrase
+  (Zustand sehr gut/gut, sehr guter Zustand), not e.g. "sehr gute Infrastruktur". `finish_status: move_in_ready` counts as ready.
+  Do not hand-edit scores or re-weight in the data; change `score_listings.py` only.
+  When adding rows, put condition words from
+  the listing (saniert, neuwertig, Erstbezug, sanierungsbedürftig, Kernsanierung, Abriss, Rohbau, Zustand sehr gut/gut…) into `condition_note`
+  so the scorer can see them; if the listing says nothing about condition, leave it empty rather than guessing.
+  The dashboard has a **Top N by fit score** filter (Off / 10 / 15 / 20 / 25, default Off, URL hash `top=`) that narrows the table,
+  map and charts to the N highest-scoring active listings among those passing the other filters.
 - `archive_listings.py` fetches live pages at 2 s spacing, which is faster than the willhaben rule. Normal runs add only a
   few rows, which is fine. For a batch of new rows, first write their detail pages from the fetched JSON into
   `/workspace/property-research/scrape-YYYY-MM-DD-*/details/detail_<adid>.html` (canonical link + `__NEXT_DATA__`
