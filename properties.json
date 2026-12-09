@@ -40060,15 +40060,15 @@
     "lat": 48.343857,
     "lon": 16.71984,
     "location_precision": "listing_coords",
-    "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/elegantes-zweifamilienhaus-mit-privatem-garten-selten-flexibel-wertvoll-1823694331/",
-    "url_alt": null,
-    "notes": "Evening watch 2026-10-09. Zweifamilienhaus (2 fully separate units); BJ 1956; plot 350 m²; HWB E; gas ZH; BK ~€301/mo. ~39 min drive (21st district) / ~79 min PT (8th district). adid 1823694331.",
+    "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/zwei-wohneinheiten-doppeltes-potenzial-selbst-wohnen-vermieten-oder-fuer-zwei-familien-882421248/",
+    "url_alt": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/elegantes-zweifamilienhaus-mit-privatem-garten-selten-flexibel-wertvoll-1823694331/",
+    "notes": "Evening watch 2026-10-09. Zweifamilienhaus (2 fully separate units); BJ 1956; plot 350 m²; HWB E; gas ZH; BK ~€301/mo. ~39 min drive (21st district) / ~79 min PT (8th district). adid 1823694331. 2026-12-09 evening: republished as willhaben 882421248 (4M Immobilien, title \"ZWEI WOHNEINHEITEN, DOPPELTES POTENZIAL ...\", EUR 449,000, published 2026-12-09 10:34 Vienna): same interior photo as the MF160 archive, same 4M contact, BJ 1956, plot 350 m2, 6 rooms, HWB E 158, BK EUR 301/month. The new ad states 210 m2 living (tracked 120 m2) and labels the house Mehrfamilienhaus (title: two units) - living_m2 left at 120 pending review. Previous ad 1823694331 disappeared 2026-10-13.",
     "research_date": "2026-10-09",
-    "listing_status": "disappeared",
+    "listing_status": "active",
     "first_seen": "2026-10-09",
-    "last_seen": "2026-10-13",
-    "change_flags": "disappeared",
-    "disappeared_date": "2026-10-13",
+    "last_seen": "2026-12-09",
+    "change_flags": "reactivated|url_refresh",
+    "disappeared_date": null,
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; DEALER=1; 4M Immobilien&Consulting GmbH & Co KG",
     "makler_name": "4M Immobilien&Consulting GmbH & Co KG",
@@ -40094,7 +40094,45 @@
     "archive": "archive/MF160.html",
     "archived_at": "2026-10-09",
     "first_seen_at": "2026-10-09T17:27",
-    "source_links": null
+    "source_links": null,
+    "fit_score": 24,
+    "fit_label": "Not recommended",
+    "fit_components": {
+      "cost": 3.0,
+      "pt": 6.4,
+      "drive": 3.2,
+      "living": 3.0,
+      "garden": 2.5,
+      "storage": 0,
+      "ready": 2.5,
+      "room5": 3.5,
+      "sauna": 0,
+      "penalty": 0
+    },
+    "rooms_ok": true,
+    "rec_summary": "Weak fit (24/100): 6 rooms: one spare for guests/office; Cellar unknown.",
+    "rec_strengths": [
+      "6 rooms: one spare for guests/office"
+    ],
+    "rec_weaknesses": [
+      "Cellar unknown",
+      "Renovation needed before moving in (est. renovation ~€688/m² (old/poor energy; condition not stated))"
+    ],
+    "rec_opportunities": [
+      "Renovate to own taste; NÖ/federal renovation subsidies (e.g. Sanierungsbonus, heating replacement) may reduce cost"
+    ],
+    "reno_estimate_low": 55000,
+    "reno_estimate_high": 110000,
+    "total_cost_low": 547553,
+    "total_cost_high": 602553,
+    "operating_monthly_est": 491,
+    "operating_note": "Est. ~€491/month: BK €301 (listing) + heating ~€190 (HWB 158, Gas). Estimate.",
+    "has_cellar": "unknown",
+    "garden_est_m2": 278,
+    "move_in_readiness": "renovation",
+    "move_in_note": "est. renovation ~€688/m² (old/poor energy; condition not stated)",
+    "fit_scored_at": "2026-12-09",
+    "reno_basis": "pre-1970 or HWB F/G: substantial renovation €450–900/m²"
   },
   {
     "id": "NEW35",
@@ -45459,13 +45497,13 @@
     "location_precision": "town_centroid_nominatim",
     "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/schluesselfertiges-einzelhaus-in-chorherrn-modern-bezugsbereit-und-ab-sofort-verfuegbar-981731589/",
     "url_alt": null,
-    "notes": "Evening watch 2026-10-19 (backlog: near-dup hit checked on the detail page). Chorherrn EFH €497,000 / 98 m² / 4 rooms / plot not stated. ~35 min drive (21st district) / ~79 min PT (8th district) from town centre. Dr. Mannlicher Immobilien, Makler 3% + USt. Same price as OB23 (Chorherrn €497k, Immobilien Tulln) but a different spec (OB23: 91 m², tech-only cellar, garage optional) — possibly a sibling house of the same builder. Over budget by ~€47k. willhaben adid 981731589.",
+    "notes": "Evening watch 2026-10-19 (backlog: near-dup hit checked on the detail page). Chorherrn EFH €497,000 / 98 m² / 4 rooms / plot not stated. ~35 min drive (21st district) / ~79 min PT (8th district) from town centre. Dr. Mannlicher Immobilien, Makler 3% + USt. Same price as OB23 (Chorherrn €497k, Immobilien Tulln) but a different spec (OB23: 91 m², tech-only cellar, garage optional) — possibly a sibling house of the same builder. Over budget by ~€47k. willhaben adid 981731589. 2026-12-09 evening: willhaben ad 981731589 (Chorherrn new-build EFH, EUR 497,000, over budget) expired (fromExpiredAdId redirect); its ImmoScout24 copy 6aad16429c3b63bfc254804a returns HTTP 410; no republish in the Tulln search or on the portals. OB23 (other Chorherrn new-build, 91 m2) still live.",
     "research_date": "2026-10-19",
-    "listing_status": "active",
+    "listing_status": "disappeared",
     "first_seen": "2026-10-19",
     "last_seen": "2026-12-09",
-    "change_flags": "seen",
-    "disappeared_date": null,
+    "change_flags": "disappeared",
+    "disappeared_date": "2026-12-09",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; Dr. Mannlicher Immobilien GmbH; ADDITIONAL_COST/FEE 3% vom Kaufpreis zzgl. 20% USt",
     "makler_name": "Dr. Mannlicher Immobilien GmbH",
@@ -45496,47 +45534,7 @@
         "source": "ImmoScout24",
         "url": "https://www.immobilienscout24.at/expose/6aad16429c3b63bfc254804a"
       }
-    ],
-    "fit_score": 55,
-    "fit_label": "Worth a look",
-    "fit_components": {
-      "cost": 14.2,
-      "pt": 6.4,
-      "drive": 4.0,
-      "living": 0.8,
-      "garden": 1.0,
-      "storage": 3.5,
-      "ready": 25.0,
-      "room5": 0,
-      "sauna": 0,
-      "penalty": 0
-    },
-    "rooms_ok": true,
-    "rec_summary": "Possible fit (55/100): 4 rooms: meets the parents/boys/girls need; Cellar mentioned; Small living area (98 m²).",
-    "rec_strengths": [
-      "4 rooms: meets the parents/boys/girls need",
-      "Cellar mentioned",
-      "Move-in ready (schlüsselfertig)"
-    ],
-    "rec_weaknesses": [
-      "Small living area (98 m²)",
-      "Garden size unknown"
-    ],
-    "rec_opportunities": [
-      "Cellar could take an office/hobby room"
-    ],
-    "reno_estimate_low": 0,
-    "reno_estimate_high": 10000,
-    "total_cost_low": 545209,
-    "total_cost_high": 555209,
-    "operating_monthly_est": 253,
-    "operating_note": "Est. ~€253/month: BK €150 (assumed, not in listing) + heating ~€103 (HWB 180 assumed, Air-source heat pump). Estimate.",
-    "has_cellar": "yes",
-    "garden_est_m2": null,
-    "move_in_readiness": "ready",
-    "move_in_note": "schlüsselfertig",
-    "fit_scored_at": "2026-12-09",
-    "reno_basis": "turnkey: minor works only"
+    ]
   },
   {
     "id": "MF167",
@@ -55014,6 +55012,10 @@
       {
         "source": "ImmoScout24",
         "url": "https://www.immobilienscout24.at/expose/6ace1fee7e120aae468c8a8f"
+      },
+      {
+        "source": "ImmoScout24",
+        "url": "https://www.immobilienscout24.at/expose/6adb9a8355ad6791e12b37ab"
       }
     ],
     "id": "NEW74",
@@ -58307,13 +58309,13 @@
     "location_precision": "listing_coords",
     "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/sanierungsbeduerftiges-wohnhaus-in-sieghartskirchen-verlassenschaftsverkauf-1509891608/",
     "url_alt": null,
-    "notes": "Evening watch 2026-11-05. Sieghartskirchen EFH €229,000 / ~180 m² / rooms unknown / plot 343 m², built ~1966. ~43 min drive (21st district) / ~76 min PT (8th district). Verlassenschaft; needs Generalsanierung; 2024 flood damage in Heizraum. willhaben adid 1509891608.",
+    "notes": "Evening watch 2026-11-05. Sieghartskirchen EFH €229,000 / ~180 m² / rooms unknown / plot 343 m², built ~1966. ~43 min drive (21st district) / ~76 min PT (8th district). Verlassenschaft; needs Generalsanierung; 2024 flood damage in Heizraum. willhaben adid 1509891608. 2026-12-09 evening: willhaben ad 1509891608 (Sieghartskirchen Verlassenschaft, EUR 229,000) expired (fromExpiredAdId redirect); its ImmoScout24 copy 6aec85684c7c85ddbb1a7ace returns HTTP 410 and dropped out of the portal search; no republish found.",
     "research_date": "2026-11-05",
-    "listing_status": "active",
+    "listing_status": "disappeared",
     "first_seen": "2026-11-05",
     "last_seen": "2026-12-09",
-    "change_flags": "seen",
-    "disappeared_date": null,
+    "change_flags": "disappeared",
+    "disappeared_date": "2026-12-09",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; Bereswill Immobilien GmbH; ADDITIONAL_COST/FEE 3% + 20% USt; Doppelmakler",
     "makler_name": "Bereswill Immobilien GmbH",
@@ -58344,47 +58346,7 @@
     "image": "img/NEW83.webp",
     "archive": "archive/NEW83.html",
     "archived_at": "2026-11-05",
-    "first_seen_at": "2026-11-05T17:37",
-    "fit_score": 11,
-    "fit_label": "Not recommended",
-    "fit_components": {
-      "cost": 11.9,
-      "pt": 7.0,
-      "drive": 2.4,
-      "living": 6.1,
-      "garden": 1.9,
-      "storage": 1.8,
-      "ready": 0.0,
-      "room5": 0,
-      "sauna": 0,
-      "penalty": -20
-    },
-    "rooms_ok": null,
-    "rec_summary": "Weak fit (11/100): Low overall cost (est. €376k–€501k incl. renovation); Spacious (180 m² living); Room count unknown — check before viewing.",
-    "rec_strengths": [
-      "Low overall cost (est. €376k–€501k incl. renovation)",
-      "Spacious (180 m² living)",
-      "Some storage (no cellar named)"
-    ],
-    "rec_weaknesses": [
-      "Room count unknown — check before viewing",
-      "Full gut / complete renovation (generalsanierung): long and costly before moving in"
-    ],
-    "rec_opportunities": [
-      "Renovate to own taste; NÖ/federal renovation subsidies (e.g. Sanierungsbonus, heating replacement) may reduce cost"
-    ],
-    "reno_estimate_low": 125000,
-    "reno_estimate_high": 250000,
-    "total_cost_low": 376213,
-    "total_cost_high": 501213,
-    "operating_monthly_est": 582,
-    "operating_note": "Est. ~€582/month: BK €150 (assumed, not in listing) + heating ~€432 (HWB 240, Gas + Wood). Estimate.",
-    "has_cellar": "storage",
-    "garden_est_m2": 235,
-    "move_in_readiness": "gut",
-    "move_in_note": "generalsanierung",
-    "fit_scored_at": "2026-12-09",
-    "reno_basis": "renovation needed, heavy (old/poor energy/complete): €700–1,400/m²"
+    "first_seen_at": "2026-11-05T17:37"
   },
   {
     "id": "NEW84",
@@ -61763,7 +61725,7 @@
   {
     "id": "MF213",
     "shortlist_rank": null,
-    "disappeared_date": "2026-12-09",
+    "disappeared_date": null,
     "price_eur": 449000,
     "living_m2": 74.0,
     "plot_m2": 1257.0,
@@ -61772,13 +61734,13 @@
     "lat": 48.32255,
     "lon": 16.643583,
     "location_precision": "listing_coords",
-    "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1500893154/",
-    "url_alt": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1302521517/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-971211939/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1879240452/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1425330461/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1383442667/",
+    "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1669628702/",
+    "url_alt": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1500893154/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1302521517/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-971211939/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1879240452/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1425330461/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/haus-mit-grosszuegigem-1-257-m-grundstueck-viel-potenzial-in-strasshof-top-preis-eur-449-000-1383442667/",
     "research_date": "2026-11-12",
-    "listing_status": "disappeared",
+    "listing_status": "active",
     "first_seen": "2026-11-12",
-    "last_seen": "2026-12-08",
-    "change_flags": "disappeared",
+    "last_seen": "2026-12-09",
+    "change_flags": "reactivated|url_refresh",
     "price_per_m2": 6067.57,
     "has_pool": false,
     "has_sauna": false,
@@ -61800,7 +61762,7 @@
     "has_garage": false,
     "parking_note": "not stated",
     "condition_note": "Zustand nicht angegeben; Gestalten Sie die Räume ganz nach Ihren Vorstellungen (Potenzial); HWB F 197,7; Zimmerzahl nicht angegeben; 74 m2 Wohnfläche.",
-    "notes": "Added 2026-11-12 morning from willhaben 1879240452 (4M Immobilien&Consulting). Strasshof EFH EUR 449,000 / 74 m2 / rooms not stated / plot 1,257 m2 / HWB F 197.7. Condition not stated (generic text, \"Potenzial\"). ~33 min drive (21st district) / ~69 min PT (8th district). 2026-11-12 evening: ad expired; same house (same price/living) republished as willhaben 1425330461; url_primary refreshed. 2026-11-14 morning: same house republished as willhaben 971211939 (EUR 449,000, 74 m2); url_primary refreshed, earlier ads 1425330461 / 1879240452 expired. 2026-11-17 evening: republished as willhaben 1383442667 (4M Immobilien, same €449k); earlier ads expired. 2026-11-22 morning: willhaben 1383442667 expired (fromExpiredAdId redirect); earlier republishes and the ImmoScout24 copies are no longer in the scrape or portal pages. 2026-11-22 morning: same house republished as willhaben 1302521517 (row reactivated); url_primary refreshed. Same house/price EUR 449,000, 74 m2, plot 1,257 m2, renovated 2016; republished by 4M Immobilien. 2026-11-29 morning: republished as willhaben 1500893154 (4M Immobilien), same EUR 449,000; old ad expired. 2026-12-09 morning: willhaben ad 1500893154 (4M Immobilien) expired (fromExpiredAdId redirect); all four ImmoScout24 copies return HTTP 410; no republish found.",
+    "notes": "Added 2026-11-12 morning from willhaben 1879240452 (4M Immobilien&Consulting). Strasshof EFH EUR 449,000 / 74 m2 / rooms not stated / plot 1,257 m2 / HWB F 197.7. Condition not stated (generic text, \"Potenzial\"). ~33 min drive (21st district) / ~69 min PT (8th district). 2026-11-12 evening: ad expired; same house (same price/living) republished as willhaben 1425330461; url_primary refreshed. 2026-11-14 morning: same house republished as willhaben 971211939 (EUR 449,000, 74 m2); url_primary refreshed, earlier ads 1425330461 / 1879240452 expired. 2026-11-17 evening: republished as willhaben 1383442667 (4M Immobilien, same €449k); earlier ads expired. 2026-11-22 morning: willhaben 1383442667 expired (fromExpiredAdId redirect); earlier republishes and the ImmoScout24 copies are no longer in the scrape or portal pages. 2026-11-22 morning: same house republished as willhaben 1302521517 (row reactivated); url_primary refreshed. Same house/price EUR 449,000, 74 m2, plot 1,257 m2, renovated 2016; republished by 4M Immobilien. 2026-11-29 morning: republished as willhaben 1500893154 (4M Immobilien), same EUR 449,000; old ad expired. 2026-12-09 morning: willhaben ad 1500893154 (4M Immobilien) expired (fromExpiredAdId redirect); all four ImmoScout24 copies return HTTP 410; no republish found. 2026-12-09 evening: republished as willhaben 1669628702 (4M Immobilien, identical title \"Haus mit grosszuegigem 1.257 m2 Grundstueck & viel Potenzial in Strasshof - Top-Preis EUR 449.000!\", same EUR 449,000 / 74 m2 / plot 1,257 m2 / HWB F 197,7 / same pin; published 2026-12-09 10:34 Vienna). Previous ad 1500893154 expired 2026-12-09 morning. Condition still not stated.",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; 4M Immobilien&Consulting GmbH & Co KG",
     "makler_name": "4M Immobilien&Consulting",
@@ -61842,7 +61804,47 @@
         "source": "ImmoScout24",
         "url": "https://www.immobilienscout24.at/expose/6b02daa6717f3487b6c53282"
       }
-    ]
+    ],
+    "fit_score": 26,
+    "fit_label": "Not recommended",
+    "fit_components": {
+      "cost": 11.8,
+      "pt": 8.4,
+      "drive": 4.4,
+      "living": 0.0,
+      "garden": 7.0,
+      "storage": 0,
+      "ready": 2.5,
+      "room5": 0,
+      "sauna": 0,
+      "penalty": -8
+    },
+    "rooms_ok": null,
+    "rec_summary": "Weak fit (26/100): Large garden (est. ~1212 m²); Room count unknown — check before viewing.",
+    "rec_strengths": [
+      "Large garden (est. ~1212 m²)"
+    ],
+    "rec_weaknesses": [
+      "Room count unknown — check before viewing",
+      "Small living area (74 m²)",
+      "Cellar unknown",
+      "Renovation needed before moving in (est. renovation ~€676/m² (old/poor energy; condition not stated))"
+    ],
+    "rec_opportunities": [
+      "Big plot: room for play area, garden shed or extension"
+    ],
+    "reno_estimate_low": 35000,
+    "reno_estimate_high": 65000,
+    "total_cost_low": 527553,
+    "total_cost_high": 557553,
+    "operating_monthly_est": 296,
+    "operating_note": "Est. ~€296/month: BK €150 (assumed, not in listing) + heating ~€146 (HWB 198, Unknown). Estimate.",
+    "has_cellar": "unknown",
+    "garden_est_m2": 1212,
+    "move_in_readiness": "renovation",
+    "move_in_note": "est. renovation ~€676/m² (old/poor energy; condition not stated)",
+    "fit_scored_at": "2026-12-09",
+    "reno_basis": "pre-1970 or HWB F/G: substantial renovation €450–900/m²"
   },
   {
     "id": "MF214",
@@ -70860,13 +70862,13 @@
     "location_precision": "listing_coords",
     "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/schoenes-einfamilienhaus-in-ranzelsdorf-zu-verkaufen-1815657001/",
     "url_alt": null,
-    "notes": "Evening watch 2026-12-04. Ranzelsdorf EFH EUR 480k (over budget by EUR 30k), 174 m2 + ca. 80 m2 cellar / 6-7 rooms / built 1979 / plot 1,069 m2 / pool + covered terrace + whirlpool + sauna / 2 garages (one with small flat above, electric heated) / gas central heating via buried LPG tank / HWB 158; Roemer Real (3% + USt assumed). Quiet, between fields; Tullnerfeld station 7 min by car. ~40 min drive (21st district) / ~78 min PT (8th district). adid 1815657001.",
+    "notes": "Evening watch 2026-12-04. Ranzelsdorf EFH EUR 480k (over budget by EUR 30k), 174 m2 + ca. 80 m2 cellar / 6-7 rooms / built 1979 / plot 1,069 m2 / pool + covered terrace + whirlpool + sauna / 2 garages (one with small flat above, electric heated) / gas central heating via buried LPG tank / HWB 158; Roemer Real (3% + USt assumed). Quiet, between fields; Tullnerfeld station 7 min by car. ~40 min drive (21st district) / ~78 min PT (8th district). adid 1815657001. 2026-12-09 evening: willhaben ad 1815657001 (Ranzelsdorf EFH, EUR 480,000, over budget) expired (fromExpiredAdId redirect); its ImmoScout24 card dropped out of the portal search; no republish found.",
     "research_date": "2026-12-04",
-    "listing_status": "active",
+    "listing_status": "disappeared",
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-09",
-    "change_flags": "seen",
-    "disappeared_date": null,
+    "change_flags": "disappeared",
+    "disappeared_date": "2026-12-09",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; Roemer Real GmbH, 3% + USt assumed",
     "makler_name": "Roemer Real GmbH",
@@ -70891,49 +70893,7 @@
     "image": "img/NEW104.webp",
     "archive": "archive/NEW104.html",
     "archived_at": "2026-12-04",
-    "first_seen_at": "2026-12-04T17:31",
-    "fit_score": 58,
-    "fit_label": "Worth a look",
-    "fit_components": {
-      "cost": 1.2,
-      "pt": 6.6,
-      "drive": 3.0,
-      "living": 6.1,
-      "garden": 7.0,
-      "storage": 3.5,
-      "ready": 25.0,
-      "room5": 3.5,
-      "sauna": 2.6,
-      "penalty": 0
-    },
-    "rooms_ok": true,
-    "rec_summary": "Possible fit (58/100): 6 rooms: one spare for guests/office; Spacious (174 m² living); High overall cost (est. €572k–€632k incl. renovation).",
-    "rec_strengths": [
-      "6 rooms: one spare for guests/office",
-      "Spacious (174 m² living)",
-      "Large garden (est. ~964 m²)",
-      "Cellar mentioned",
-      "Sauna",
-      "Move-in ready (move_in_ready)"
-    ],
-    "rec_weaknesses": [
-      "High overall cost (est. €572k–€632k incl. renovation)"
-    ],
-    "rec_opportunities": [
-      "Big plot: room for play area, garden shed or extension"
-    ],
-    "reno_estimate_low": 45000,
-    "reno_estimate_high": 105000,
-    "total_cost_low": 571560,
-    "total_cost_high": 631560,
-    "operating_monthly_est": 425,
-    "operating_note": "Est. ~€425/month: BK €150 (assumed, not in listing) + heating ~€275 (HWB 158, Gas). Estimate.",
-    "has_cellar": "yes",
-    "garden_est_m2": 964,
-    "move_in_readiness": "ready",
-    "move_in_note": "move_in_ready",
-    "fit_scored_at": "2026-12-09",
-    "reno_basis": "1970–89 or HWB D/E: partial renovation €250–600/m²"
+    "first_seen_at": "2026-12-04T17:31"
   },
   {
     "id": "VIE72",
