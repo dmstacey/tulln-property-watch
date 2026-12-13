@@ -53640,6 +53640,10 @@
       {
         "source": "Raiffeisen",
         "url": "https://www.raiffeisen-immobilien.at/de/immobilien/kauf/1210/wien/gartenidylle-in-stammersdorf-gepflegte-2-zimmer-wohnung-mit-wintergarten-und-sonnigem-eigengarten.0001012472"
+      },
+      {
+        "source": "ImmoScout24",
+        "url": "https://www.immobilienscout24.at/expose/6b1be0c389373c9033925197"
       }
     ],
     "id": "VIE42",
@@ -55664,13 +55668,13 @@
     "location_precision": "listing_coords",
     "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/wien/wien-1220-donaustadt/eckreihenhaus-mit-traumhaften-garten-in-ruhelage-von-1220-wien-949474567/",
     "url_alt": null,
-    "notes": "Evening watch 2026-11-01. Wien 22., Donaustadt RH €495,000 / 108 m² / 4 rooms / plot 218.9 m². ~19 min drive (21st district) / ~41 min PT (8th district). Over budget. Corner row house in a Reihenhausanlage: the ~219 m² is an Eigengarten (likely Wohnungseigentum, no separate plot; check). willhaben counts 5 rooms, the description lists living room + 3 rooms/Kabinett upstairs (4). Needs modernisation, HWB G. Putz Real Estate, 3% + USt. willhaben adid 949474567. 2026-11-30 evening: price dropped EUR 495,000 -> EUR 449,000.",
+    "notes": "Evening watch 2026-11-01. Wien 22., Donaustadt RH €495,000 / 108 m² / 4 rooms / plot 218.9 m². ~19 min drive (21st district) / ~41 min PT (8th district). Over budget. Corner row house in a Reihenhausanlage: the ~219 m² is an Eigengarten (likely Wohnungseigentum, no separate plot; check). willhaben counts 5 rooms, the description lists living room + 3 rooms/Kabinett upstairs (4). Needs modernisation, HWB G. Putz Real Estate, 3% + USt. willhaben adid 949474567. 2026-11-30 evening: price dropped EUR 495,000 -> EUR 449,000. 2026-12-13 evening: willhaben ad expired (fromExpiredAdId redirect) on liveness check",
     "research_date": "2026-11-01",
-    "listing_status": "active",
+    "listing_status": "disappeared",
     "first_seen": "2026-11-01",
     "last_seen": "2026-12-13",
-    "change_flags": "price_drop",
-    "disappeared_date": null,
+    "change_flags": "disappeared",
+    "disappeared_date": "2026-12-13",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; Putz Real Estate GmbH; ADDITIONAL_COST/FEE 3% des Kaufpreises zzgl. 20% USt.",
     "makler_name": "Putz Real Estate GmbH",
@@ -55714,50 +55718,7 @@
         "at": "2026-11-30"
       }
     ],
-    "price_changed_at": "2026-11-30",
-    "fit_score": 27,
-    "fit_label": "Not recommended",
-    "fit_components": {
-      "cost": 0.0,
-      "pt": 11.3,
-      "drive": 7.0,
-      "living": 1.8,
-      "garden": 0.8,
-      "storage": 3.5,
-      "ready": 2.5,
-      "room5": 0,
-      "sauna": 0,
-      "penalty": 0
-    },
-    "rooms_ok": true,
-    "rec_summary": "Weak fit (27/100): Good public transport to the 8th district (41 min); Short drive to the 21st district (19 min); High overall cost (est. €568k–€643k incl. renovation).",
-    "rec_strengths": [
-      "Good public transport to the 8th district (41 min)",
-      "Short drive to the 21st district (19 min)",
-      "4 rooms: meets the parents/boys/girls need",
-      "Cellar mentioned"
-    ],
-    "rec_weaknesses": [
-      "High overall cost (est. €568k–€643k incl. renovation)",
-      "Renovation needed before moving in (listing: renovation needed)"
-    ],
-    "rec_opportunities": [
-      "Price already cut by €46k: seller may negotiate",
-      "Renovate to own taste; NÖ/federal renovation subsidies (e.g. Sanierungsbonus, heating replacement) may reduce cost",
-      "Cellar could take an office/hobby room"
-    ],
-    "reno_estimate_low": 75000,
-    "reno_estimate_high": 150000,
-    "total_cost_low": 567553,
-    "total_cost_high": 642553,
-    "operating_monthly_est": 337,
-    "operating_note": "Est. ~€337/month: BK €150 (assumed, not in listing) + heating ~€187 (HWB 174, District heating). Estimate.",
-    "has_cellar": "yes",
-    "garden_est_m2": 154,
-    "move_in_readiness": "renovation",
-    "move_in_note": "listing: renovation needed",
-    "fit_scored_at": "2026-12-13",
-    "reno_basis": "renovation needed, heavy (old/poor energy/complete): €700–1,400/m²"
+    "price_changed_at": "2026-11-30"
   },
   {
     "id": "MF189",
@@ -65024,7 +64985,7 @@
   {
     "id": "S2W74",
     "shortlist_rank": null,
-    "disappeared_date": "2026-12-10",
+    "disappeared_date": null,
     "price_eur": 329998,
     "living_m2": 73.4,
     "plot_m2": 658.0,
@@ -65033,13 +64994,13 @@
     "lat": 48.44888,
     "lon": 16.49425,
     "location_precision": "listing_coords",
-    "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-1943808368/",
-    "url_alt": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-1539498039/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-2036779953/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-994309968/",
+    "url_primary": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-994282268/",
+    "url_alt": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-1943808368/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-1539498039/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-2036779953/ ; https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/einfamilienhaus-mit-unverbaubaren-weitblick-in-ruhelage-994309968/",
     "research_date": "2026-11-22",
-    "listing_status": "disappeared",
+    "listing_status": "active",
     "first_seen": "2026-11-22",
-    "last_seen": "2026-12-10",
-    "change_flags": "disappeared",
+    "last_seen": "2026-12-13",
+    "change_flags": "reactivated|url_refresh",
     "price_per_m2": 4495.89,
     "has_pool": true,
     "has_sauna": false,
@@ -65061,7 +65022,7 @@
     "has_garage": false,
     "parking_note": "nicht angegeben",
     "condition_note": "bewohnbar, PVC-Fenster einbruchshemmend mit Rollläden; 3,5 Zimmer im EG ca. 73 m², eigene Wohneinheit im Untergeschoss (Küche, Schlaf-/Wohnbereich); Pelletofen, teils Elektropaneele; runder Pool, Terrasse 36 m², Balkon 6 m², zwei Gartenhäuser; Garten ca. 500 m²; Hausbrunnen",
-    "notes": "Evening watch 2026-11-22. Hautzendorf EFH €329,998 / 73.4 m² / plot 658 m² / 3(.5) rooms / HWB D 83.9 / pool / separate basement unit. ~28 min drive (21st district) / ~72 min PT (8th district). Only 3 rooms on the ground floor plus basement unit. Maximilian Mayrhofer Immobilien. Published 2026-11-22. willhaben adid 994309968. 2026-11-27 evening: republished as willhaben 2036779953 (same EUR 329,998, 73 m2); old ad 994309968 expired. 2026-12-05 evening: republished as willhaben 1539498039 (same price); previous ad 2036779953 expired. 2026-12-08 evening: republished as willhaben 1943808368 (Maximilian Mayrhofer Immobilien, same EUR 329,998 / 73.4 m2 / plot 658 m2); previous ad 1539498039 expired (liveness redirect with fromExpiredAdId). 2026-12-10 evening: willhaben ad 1943808368 expired; no republish found in the Mistelbach search.",
+    "notes": "Evening watch 2026-11-22. Hautzendorf EFH €329,998 / 73.4 m² / plot 658 m² / 3(.5) rooms / HWB D 83.9 / pool / separate basement unit. ~28 min drive (21st district) / ~72 min PT (8th district). Only 3 rooms on the ground floor plus basement unit. Maximilian Mayrhofer Immobilien. Published 2026-11-22. willhaben adid 994309968. 2026-11-27 evening: republished as willhaben 2036779953 (same EUR 329,998, 73 m2); old ad 994309968 expired. 2026-12-05 evening: republished as willhaben 1539498039 (same price); previous ad 2036779953 expired. 2026-12-08 evening: republished as willhaben 1943808368 (Maximilian Mayrhofer Immobilien, same EUR 329,998 / 73.4 m2 / plot 658 m2); previous ad 1539498039 expired (liveness redirect with fromExpiredAdId). 2026-12-10 evening: willhaben ad 1943808368 expired; no republish found in the Mistelbach search. 2026-12-13 evening: Republished under new willhaben adid 994282268 (same price EUR 329,998, 73.4 m2, plot 658 m2, 3 rooms); reactivated.",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; Maximilian Mayrhofer Immobilien",
     "makler_name": "Maximilian Mayrhofer Immobilien",
@@ -65087,7 +65048,49 @@
     "archive": "archive/S2W74.html",
     "archived_at": "2026-11-22",
     "first_seen_at": "2026-11-22T17:34",
-    "source_links": null
+    "source_links": null,
+    "fit_score": 56,
+    "fit_label": "Worth a look",
+    "fit_components": {
+      "cost": 32.0,
+      "pt": 7.8,
+      "drive": 5.4,
+      "living": 0.0,
+      "garden": 7.0,
+      "storage": 3.5,
+      "ready": 25.0,
+      "room5": 0,
+      "sauna": 0,
+      "penalty": -25
+    },
+    "rooms_ok": false,
+    "rec_summary": "Possible fit (56/100): Low overall cost (est. €382k–€407k incl. renovation); Short drive to the 21st district (28 min); Only 3 rooms — fails the 4-room need.",
+    "rec_strengths": [
+      "Low overall cost (est. €382k–€407k incl. renovation)",
+      "Short drive to the 21st district (28 min)",
+      "Large garden (est. ~613 m²)",
+      "Cellar mentioned",
+      "Move-in ready (bezugsfertig)"
+    ],
+    "rec_weaknesses": [
+      "Only 3 rooms — fails the 4-room need",
+      "Small living area (73 m²)"
+    ],
+    "rec_opportunities": [
+      "Big plot: room for play area, garden shed or extension"
+    ],
+    "reno_estimate_low": 20000,
+    "reno_estimate_high": 45000,
+    "total_cost_low": 382008,
+    "total_cost_high": 407008,
+    "operating_monthly_est": 212,
+    "operating_note": "Est. ~€212/month: BK €150 (assumed, not in listing) + heating ~€62 (HWB 84, Pellets + Electric). Estimate.",
+    "has_cellar": "yes",
+    "garden_est_m2": 613,
+    "move_in_readiness": "ready",
+    "move_in_note": "bezugsfertig",
+    "fit_scored_at": "2026-12-13",
+    "reno_basis": "1970–89 or HWB D/E: partial renovation €250–600/m²"
   },
   {
     "id": "NEW94",
@@ -72410,7 +72413,7 @@
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
     "disappeared_date": null,
-    "change_flags": "new",
+    "change_flags": "seen",
     "seller_type": "private",
     "seller_type_note": "ISPRIVATE=1; private seller, no commission stated",
     "makler_name": null,
@@ -72523,7 +72526,7 @@
     "first_seen": "2026-12-13",
     "last_seen": "2026-12-13",
     "disappeared_date": null,
-    "change_flags": "new",
+    "change_flags": "seen",
     "seller_type": "makler",
     "seller_type_note": "ISPRIVATE=0; Engel & Voelkers Korneuburg, 3% + 20% USt",
     "makler_name": "Engel & Völkers Korneuburg",
@@ -72546,7 +72549,12 @@
     "finish_status_note": "Zustand sehr gut/gut, 2002 modernisiert",
     "finish_status_source": "willhaben detail (condition/description)",
     "region": "Marchfeld",
-    "source_links": [],
+    "source_links": [
+      {
+        "source": "ImmoScout24",
+        "url": "https://www.immobilienscout24.at/expose/6b1d11172752a421c1dfc410"
+      }
+    ],
     "image": "img/MF256.webp",
     "archive": "archive/MF256.html",
     "archived_at": "2026-12-13",
