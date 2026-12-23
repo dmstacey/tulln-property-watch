@@ -133,6 +133,25 @@ Disappeared rows that turn up identically (price, living, plot) on a portal are 
 Stop paginating when a page returns fewer ads than `rows`. Per run that is ~23 search requests plus a handful of
 liveness/detail requests.
 
+**Portal liveness (required every evening run, added 2026-12-24):** `match_and_liveness.py` only liveness-checks
+willhaben detail URLs, and portal rows were only kept "seen" when their card showed up in a portal search. A portal ad
+that vanished from the search pages (ImmoScout24 search results are capped/rotate) was never re-opened, and
+`apply_updates.py` bumps `last_seen` for every active row, so `last_seen` does not prove a listing is still online.
+HL73 (ImmoScout24, Highly recommended) dropped out of the ImmoScout24 results after 2026-11-08 and its expose returned
+410 "Immobilie nicht gefunden", yet it stayed active until 2026-12-24. So every run must also:
+1. For every **active** row, open `url_primary` **and** each `url_alt` / `source_links` URL that is not willhaben-search
+   matched (at minimum every row whose `url_primary` is not willhaben, plus all willhaben rows whose primary ad expired).
+   Gone = HTTP 404/410, willhaben `fromExpiredAdId` redirect, ImmoScout24 "Immobilie nicht gefunden", derStandard 404
+   "nicht mehr verfügbar" (its 200 pages contain the phrase only as a UI translation string), dibeo `entityRemoved=1`,
+   Raiffeisen/ir.at/findheim 404/410.
+2. If `url_primary` is gone but another stored URL is live, switch `url_primary` to the live copy (old one to `url_alt`)
+   and note it.
+3. If no stored URL is live, look for a republish in this run's willhaben/portal parses (same PLZ/town, price and m²);
+   otherwise set `listing_status: disappeared`, `disappeared_date`, `change_flags: disappeared` with a note.
+4. Bot-walled sites (remax.at HTTP 298, immowelt 403, gesucht-gefunden.at "Domain gesperrt") are **unverifiable**:
+   keep the row as it is and report it as unverifiable, never mark it dead on that basis alone.
+5. `url_alt` may hold several URLs separated by ` ; `; check each one.
+
 **Every candidate gets a decision in the run that sees it** (added, mapped to an existing row via `url_alt`, or put on
 `skip_adids.json` with a reason). Never leave candidates "longstanding untracked" across runs: if a run lacks time,
 list them under **Undecided** in the changelog and decide them in the next run. (2026-10-17 backlog review: 34 such ads
@@ -312,9 +331,9 @@ git push origin main
   `ignoreCommand` then skips the build; the next normal commit deploys everything (it diffs against the last deployed
   commit). Commits touching only non-deployed files (archive/, tools/, *.py, *.md, csv, first-seen-times.json) are
   skipped automatically.
-- `archive/` is **not** deployed (`.vercelignore`); `vercel.json` rewrites `/archive…` to the copy in the public GitHub
-  repo (raw.githack proxy), so "Archived copy" links keep their same-site URLs (new copies live a few minutes after the
-  push). Main photos are `img/<id>.webp` (≤800 px, WebP q≈75) and stay deployed so map popups work after a listing is gone.
+- Archive HTML (`archive/index.html`, `archive/<id>.html`) **is** deployed and served by Vercel since 2026-12-24 (raw.githack
+  began answering 403, which broke every "Archived copy" link). Only the photos `archive/<id>/NN.jpg` stay out
+  (`.vercelignore`); `vercel.json` rewrites `/archive/<id>/<file>` to GitHub raw, so the same-site URLs still work. Main photos are `img/<id>.webp` (≤800 px, WebP q≈75) and stay deployed so map popups work after a listing is gone.
 - If Auto-review blocks `git commit`/`git push`, retry the **same command unchanged** with
   `request_smart_mode_approval: true` and `smart_mode_block_reason` = the exact block text. If that is denied, stop and
   report.

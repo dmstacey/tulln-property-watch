@@ -47,6 +47,9 @@ x1.5 inside the cost component of the score only (displayed renovation/total-cos
   tulln_station 10  (component key kept for compatibility) km to the nearer of
               Bahnhof Tullnerfeld (48.2945, 15.9960), Bahnhof Tulln an der Donau (48.3274, 16.0648)
               and Bahnhof Stockerau (48.3827, 16.2126), OpenStreetMap station positions.
+2026-12-24 (later): owner asked to respect the Danube -> km is now the DRIVING distance (OSRM)
+  to the nearest of the three stations, cached in station_drive_cache.json (straight-line only as
+  fallback when OSRM is unreachable). Curve and weights unchanged.
   cost 30.6 · commute 16.5 (PT 10.2 + car 6.3) · ready 22.5 · space 11.7 (living 5.4 + garden 6.3)
   storage 3.2 · 5th room 3.2 · sauna 2.3
 Previous weights (2026-12-23, Tulln / Tullnerfeld only, 9 points):
@@ -116,14 +119,105 @@ def haversine_km(lat1, lon1, lat2, lon2):
     h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
     return 2 * r * math.asin(math.sqrt(h))
 
+# 2026-12-24: owner asked for driving distance (respects the Danube: south-bank villages such as
+# Hoeflein an der Donau / Altenberg / St. Andrae-Woerdern are ~5-7 km straight-line from Stockerau but
+# ~14-24 km by road). Driving km come from the OSRM table API and are cached in station_drive_cache.json
+# (key "lat,lon" rounded to 5 decimals -> {"km": driving km to the nearest station, "station": name}).
+# Only coordinates missing from the cache are queried (batches of 50); if OSRM is unreachable the
+# straight-line (haversine) distance is used for those and nothing is cached.
+STATION_DRIVE_CACHE = os.path.join(here, "station_drive_cache.json")
+_DRIVE_CACHE = None
+_DRIVE_DIRTY = False
+
+def _coord_key(lat, lon):
+    return f"{lat:.5f},{lon:.5f}"
+
+def _load_drive_cache():
+    global _DRIVE_CACHE
+    if _DRIVE_CACHE is None:
+        try:
+            _DRIVE_CACHE = json.load(open(STATION_DRIVE_CACHE, encoding="utf-8"))
+        except (OSError, ValueError):
+            _DRIVE_CACHE = {}
+    return _DRIVE_CACHE
+
+def _save_drive_cache():
+    global _DRIVE_DIRTY
+    if _DRIVE_DIRTY and _DRIVE_CACHE is not None:
+        tmp = STATION_DRIVE_CACHE + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump(_DRIVE_CACHE, f, indent=1, ensure_ascii=False, sort_keys=True)
+            f.write("\n")
+        os.replace(tmp, STATION_DRIVE_CACHE)
+        _DRIVE_DIRTY = False
+
+def _osrm_drive_km(keys):
+    """Query OSRM for uncached 'lat,lon' keys; returns {key: (km, station)} or {} on failure."""
+    import urllib.request, time
+    names = list(TULLN_STATIONS)
+    out = {}
+    for i in range(0, len(keys), 50):
+        batch = keys[i:i + 50]
+        coords = [f"{TULLN_STATIONS[n][1]},{TULLN_STATIONS[n][0]}" for n in names]
+        coords += [f"{k.split(',')[1]},{k.split(',')[0]}" for k in batch]
+        src = ";".join(str(len(names) + j) for j in range(len(batch)))
+        url = ("https://router.project-osrm.org/table/v1/driving/" + ";".join(coords) +
+               f"?annotations=distance&sources={src}&destinations=" + ";".join(str(j) for j in range(len(names))))
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "property-watch-research/1.0"})
+            d = json.load(urllib.request.urlopen(req, timeout=60))
+            if d.get("code") != "Ok":
+                raise ValueError(d.get("code"))
+        except Exception as e:  # network error, rate limit, ...
+            print(f"score_listings: OSRM unavailable ({e}); straight-line fallback for {len(keys) - len(out)} coordinate(s)")
+            return out
+        for j, k in enumerate(batch):
+            row = d["distances"][j]
+            vals = [(row[s], names[s]) for s in range(len(names)) if row[s] is not None]
+            if vals:
+                m, st = min(vals)
+                out[k] = (round(m / 1000, 2), st)
+        time.sleep(1.5)
+    return out
+
+def prefetch_station_drives(listings):
+    """Fill the drive cache for every listing coordinate not cached yet (one OSRM pass)."""
+    global _DRIVE_DIRTY
+    cache = _load_drive_cache()
+    missing = []
+    for p in listings:
+        try:
+            k = _coord_key(float(p.get("lat")), float(p.get("lon")))
+        except (TypeError, ValueError):
+            continue
+        if k not in cache and k not in missing:
+            missing.append(k)
+    if missing:
+        for k, (km, st) in _osrm_drive_km(missing).items():
+            cache[k] = {"km": km, "station": st}
+            _DRIVE_DIRTY = True
+        _save_drive_cache()
+
 def station_distance(p):
-    """(km to the nearer of the Tullnerfeld / Tulln / Stockerau stations, station name) or (None, None)."""
+    """(driving km to the nearest of the Tullnerfeld / Tulln / Stockerau stations, station name,
+    'drive' or 'straight') or (None, None, None). Straight-line only if OSRM could not be reached."""
     try:
         lat, lon = float(p.get("lat")), float(p.get("lon"))
     except (TypeError, ValueError):
-        return None, None
+        return None, None, None
+    cache = _load_drive_cache()
+    k = _coord_key(lat, lon)
+    if k not in cache:
+        global _DRIVE_DIRTY
+        got = _osrm_drive_km([k])
+        if k in got:
+            cache[k] = {"km": got[k][0], "station": got[k][1]}
+            _DRIVE_DIRTY = True
+            _save_drive_cache()
+    if k in cache:
+        return float(cache[k]["km"]), cache[k]["station"], "drive"
     best = min((haversine_km(lat, lon, a, b), n) for n, (a, b) in TULLN_STATIONS.items())
-    return best[0], best[1]
+    return best[0], best[1], "straight"
 
 def station_frac(km):
     if km is None or km >= STATION_ZERO_KM:
@@ -359,7 +453,7 @@ def score_one(p):
     comp["ready"] = round(MAX["ready"] * READY_FRAC.get(rlev, rfrac), 1)
     comp["room5"] = MAX["room5"] if rooms and rooms >= 5 else 0
     comp["sauna"] = MAX["sauna"] if p.get("has_sauna") else 0
-    st_km, st_name = station_distance(p)
+    st_km, st_name, st_kind = station_distance(p)
     comp["tulln_station"] = round(MAX["tulln_station"] * station_frac(st_km), 1)
     pen = 0
     if rooms is None:
@@ -397,9 +491,9 @@ def score_one(p):
     else: W.append("Cellar unknown")
     if p.get("has_sauna"): S.append("Sauna")
     if st_km is not None and st_km <= 5:
-        S.append(f"Near Bahnhof {st_name} (~{st_km:.1f} km)")
+        S.append(f"Near Bahnhof {st_name} (~{st_km:.1f} km{' drive' if st_kind == 'drive' else ''})")
     elif st_km is not None and st_km <= 12:
-        S.append(f"Short drive to Bahnhof {st_name} (~{st_km:.1f} km)")
+        S.append(f"Short drive to Bahnhof {st_name} (~{st_km:.1f} km{' drive' if st_kind == 'drive' else ''})")
     if not family: W.append(f"Type {typ or 'unknown'} is not a plain family home")
     if rlev == "ready": S.append(f"Move-in ready ({rwhy})")
     elif rlev == "minor": S.append(f"Close to move-in ready: minor updates only ({rwhy})")
@@ -430,6 +524,7 @@ def score_one(p):
     }
 
 def label_all(arr):
+    prefetch_station_drives(arr)
     res = {}
     for p in arr:
         if (p.get("listing_status") or "active") == "active" and p.get("category") != "sold":

@@ -33,9 +33,9 @@ What it does, per listing (active listings first, then sold/disappeared):
   * Rebuilds archive/index.html.
   * Sites that block bots (immowelt/DataDome, remax/Turnstile) are skipped – never bypassed.
 
-Links inside archive pages are root-relative (/archive/<id>, /img/<id>.webp). archive/ is NOT uploaded to Vercel
-(.vercelignore); vercel.json rewrites /archive, /archive/<id> and /archive/<id>/<file> to the copy in the public GitHub
-repo (raw.githack.com proxy), so the URLs stay the same. Main photos are img/<id>.webp (≤800 px, q≈75).
+Links inside archive pages are root-relative (/archive/<id>, /img/<id>.webp). Since 2026-12-24 the archive HTML pages
+ARE uploaded to Vercel and served directly (raw.githack started answering 403); only the photos archive/<id>/NN.jpg are
+excluded (.vercelignore) and vercel.json rewrites /archive/<id>/<file> to GitHub raw (serves JPEG correctly). Main photos are img/<id>.webp (≤800 px, q≈75).
 
 Requires: Python 3.9+, Pillow, beautifulsoup4  (pip install Pillow beautifulsoup4)
 """

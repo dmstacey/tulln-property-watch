@@ -1,19 +1,11 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "ignoreCommand": "case \"$VERCEL_GIT_COMMIT_MESSAGE\" in *'[skip deploy]'*) exit 0;; esac; git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- index.html img icons manifest.json commute-zones.geojson properties.json vercel.json && exit 0 || exit 1",
+  "ignoreCommand": "case \"$VERCEL_GIT_COMMIT_MESSAGE\" in *'[skip deploy]'*) exit 0;; esac; git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- index.html img icons manifest.json commute-zones.geojson properties.json vercel.json archive && exit 0 || exit 1",
   "rewrites": [
     {
-      "source": "/archive",
-      "destination": "https://raw.githack.com/dmstacey/tulln-property-watch/main/archive/index.html"
-    },
-    {
-      "source": "/archive/:id",
-      "destination": "https://raw.githack.com/dmstacey/tulln-property-watch/main/archive/:id.html"
-    },
-    {
       "source": "/archive/:id/:file",
-      "destination": "https://raw.githack.com/dmstacey/tulln-property-watch/main/archive/:id/:file"
+      "destination": "https://raw.githubusercontent.com/dmstacey/tulln-property-watch/main/archive/:id/:file"
     }
   ]
 }

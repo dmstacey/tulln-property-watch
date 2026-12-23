@@ -1,5 +1,6 @@
-# Only the static site is deployed. Saved listing copies (archive/) are served from GitHub via raw.githack.
-archive/
+# Archive HTML pages (archive/index.html, archive/<id>.html, ~9 MB) are served by Vercel since 2026-12-24.
+# Only the archive photos (~390 MB, archive/<id>/NN.jpg) are not uploaded; vercel.json rewrites them to GitHub raw.
+archive/*/*.jpg
 tools/
 __pycache__/
 *.py

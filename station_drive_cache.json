@@ -1,0 +1,2382 @@
+{
+ "48.14045,16.39583": {
+  "km": 40.06,
+  "station": "Stockerau"
+ },
+ "48.14166,16.68728": {
+  "km": 55.03,
+  "station": "Stockerau"
+ },
+ "48.14314,16.32685": {
+  "km": 38.54,
+  "station": "Tullnerfeld"
+ },
+ "48.14328,16.29323": {
+  "km": 35.35,
+  "station": "Tulln an der Donau"
+ },
+ "48.14678,16.35233": {
+  "km": 39.99,
+  "station": "Tullnerfeld"
+ },
+ "48.14768,16.35431": {
+  "km": 39.92,
+  "station": "Tullnerfeld"
+ },
+ "48.14795,16.35221": {
+  "km": 39.76,
+  "station": "Tullnerfeld"
+ },
+ "48.14798,16.70768": {
+  "km": 55.2,
+  "station": "Stockerau"
+ },
+ "48.14931,16.70262": {
+  "km": 54.66,
+  "station": "Stockerau"
+ },
+ "48.15029,16.46749": {
+  "km": 39.59,
+  "station": "Stockerau"
+ },
+ "48.15046,16.32751": {
+  "km": 38.27,
+  "station": "Tullnerfeld"
+ },
+ "48.15047,16.46704": {
+  "km": 39.35,
+  "station": "Stockerau"
+ },
+ "48.15055,16.69523": {
+  "km": 54.65,
+  "station": "Stockerau"
+ },
+ "48.15270,16.66063": {
+  "km": 53.29,
+  "station": "Stockerau"
+ },
+ "48.15511,16.86727": {
+  "km": 65.13,
+  "station": "Stockerau"
+ },
+ "48.15613,16.69153": {
+  "km": 53.55,
+  "station": "Stockerau"
+ },
+ "48.15775,16.39314": {
+  "km": 37.43,
+  "station": "Stockerau"
+ },
+ "48.15842,16.48379": {
+  "km": 39.65,
+  "station": "Stockerau"
+ },
+ "48.15863,16.28525": {
+  "km": 33.35,
+  "station": "Tulln an der Donau"
+ },
+ "48.15916,16.27599": {
+  "km": 32.51,
+  "station": "Tulln an der Donau"
+ },
+ "48.15990,16.48477": {
+  "km": 39.96,
+  "station": "Stockerau"
+ },
+ "48.16328,16.42762": {
+  "km": 36.98,
+  "station": "Stockerau"
+ },
+ "48.16331,16.44463": {
+  "km": 37.63,
+  "station": "Stockerau"
+ },
+ "48.16423,16.40802": {
+  "km": 39.14,
+  "station": "Stockerau"
+ },
+ "48.16427,16.78219": {
+  "km": 56.53,
+  "station": "Stockerau"
+ },
+ "48.16431,16.78263": {
+  "km": 56.56,
+  "station": "Stockerau"
+ },
+ "48.16550,16.78197": {
+  "km": 56.47,
+  "station": "Stockerau"
+ },
+ "48.16626,16.56960": {
+  "km": 48.32,
+  "station": "Stockerau"
+ },
+ "48.16917,16.61358": {
+  "km": 51.43,
+  "station": "Stockerau"
+ },
+ "48.16933,16.56618": {
+  "km": 47.86,
+  "station": "Stockerau"
+ },
+ "48.16959,16.56698": {
+  "km": 47.85,
+  "station": "Stockerau"
+ },
+ "48.17018,16.81175": {
+  "km": 58.95,
+  "station": "Stockerau"
+ },
+ "48.17442,16.42387": {
+  "km": 35.7,
+  "station": "Stockerau"
+ },
+ "48.17765,16.88356": {
+  "km": 65.24,
+  "station": "Stockerau"
+ },
+ "48.17949,16.66509": {
+  "km": 50.11,
+  "station": "Stockerau"
+ },
+ "48.18316,16.89891": {
+  "km": 66.41,
+  "station": "Stockerau"
+ },
+ "48.18338,16.54596": {
+  "km": 46.49,
+  "station": "Stockerau"
+ },
+ "48.18418,16.85423": {
+  "km": 61.49,
+  "station": "Stockerau"
+ },
+ "48.18596,16.54126": {
+  "km": 45.42,
+  "station": "Stockerau"
+ },
+ "48.18676,16.84701": {
+  "km": 61.11,
+  "station": "Stockerau"
+ },
+ "48.18687,16.54240": {
+  "km": 45.3,
+  "station": "Stockerau"
+ },
+ "48.18976,16.63908": {
+  "km": 47.81,
+  "station": "Stockerau"
+ },
+ "48.18991,16.54260": {
+  "km": 44.84,
+  "station": "Stockerau"
+ },
+ "48.19009,16.57489": {
+  "km": 45.78,
+  "station": "Stockerau"
+ },
+ "48.19044,16.56933": {
+  "km": 45.49,
+  "station": "Stockerau"
+ },
+ "48.19077,16.78072": {
+  "km": 54.66,
+  "station": "Stockerau"
+ },
+ "48.19196,16.84458": {
+  "km": 60.45,
+  "station": "Stockerau"
+ },
+ "48.19359,16.57157": {
+  "km": 45.01,
+  "station": "Stockerau"
+ },
+ "48.19385,16.79240": {
+  "km": 55.38,
+  "station": "Stockerau"
+ },
+ "48.19448,16.53904": {
+  "km": 40.05,
+  "station": "Stockerau"
+ },
+ "48.19513,16.56753": {
+  "km": 44.63,
+  "station": "Stockerau"
+ },
+ "48.19620,16.73362": {
+  "km": 50.69,
+  "station": "Stockerau"
+ },
+ "48.19751,16.57431": {
+  "km": 45.37,
+  "station": "Stockerau"
+ },
+ "48.19758,16.56803": {
+  "km": 44.74,
+  "station": "Stockerau"
+ },
+ "48.19938,16.79215": {
+  "km": 55.44,
+  "station": "Stockerau"
+ },
+ "48.20020,16.54372": {
+  "km": 39.52,
+  "station": "Stockerau"
+ },
+ "48.20073,16.55267": {
+  "km": 43.6,
+  "station": "Stockerau"
+ },
+ "48.20113,16.71735": {
+  "km": 49.32,
+  "station": "Stockerau"
+ },
+ "48.20177,16.54035": {
+  "km": 39.15,
+  "station": "Stockerau"
+ },
+ "48.20293,16.56882": {
+  "km": 44.33,
+  "station": "Stockerau"
+ },
+ "48.20509,16.58156": {
+  "km": 46.0,
+  "station": "Stockerau"
+ },
+ "48.20552,16.51375": {
+  "km": 37.04,
+  "station": "Stockerau"
+ },
+ "48.20757,16.62595": {
+  "km": 45.56,
+  "station": "Stockerau"
+ },
+ "48.20815,16.51052": {
+  "km": 36.48,
+  "station": "Stockerau"
+ },
+ "48.20880,16.60750": {
+  "km": 46.95,
+  "station": "Stockerau"
+ },
+ "48.20971,16.53334": {
+  "km": 37.8,
+  "station": "Stockerau"
+ },
+ "48.20985,16.62848": {
+  "km": 45.25,
+  "station": "Stockerau"
+ },
+ "48.21021,16.53788": {
+  "km": 38.01,
+  "station": "Stockerau"
+ },
+ "48.21155,16.51662": {
+  "km": 36.58,
+  "station": "Stockerau"
+ },
+ "48.21194,16.53439": {
+  "km": 37.73,
+  "station": "Stockerau"
+ },
+ "48.21252,16.25191": {
+  "km": 24.68,
+  "station": "Tulln an der Donau"
+ },
+ "48.21402,16.25445": {
+  "km": 24.87,
+  "station": "Tulln an der Donau"
+ },
+ "48.21422,16.23643": {
+  "km": 23.46,
+  "station": "Tulln an der Donau"
+ },
+ "48.21431,16.53382": {
+  "km": 37.8,
+  "station": "Stockerau"
+ },
+ "48.21436,16.48607": {
+  "km": 34.29,
+  "station": "Stockerau"
+ },
+ "48.21438,16.62570": {
+  "km": 45.73,
+  "station": "Stockerau"
+ },
+ "48.21469,16.52298": {
+  "km": 36.68,
+  "station": "Stockerau"
+ },
+ "48.21540,16.29960": {
+  "km": 30.08,
+  "station": "Tulln an der Donau"
+ },
+ "48.21756,16.53643": {
+  "km": 37.93,
+  "station": "Stockerau"
+ },
+ "48.21823,16.69264": {
+  "km": 46.13,
+  "station": "Stockerau"
+ },
+ "48.21889,16.49491": {
+  "km": 34.78,
+  "station": "Stockerau"
+ },
+ "48.22097,16.24133": {
+  "km": 25.05,
+  "station": "Tulln an der Donau"
+ },
+ "48.22104,16.22771": {
+  "km": 26.43,
+  "station": "Tulln an der Donau"
+ },
+ "48.22120,16.90398": {
+  "km": 62.46,
+  "station": "Stockerau"
+ },
+ "48.22281,16.68426": {
+  "km": 45.7,
+  "station": "Stockerau"
+ },
+ "48.22281,16.81893": {
+  "km": 55.79,
+  "station": "Stockerau"
+ },
+ "48.22352,16.81977": {
+  "km": 55.89,
+  "station": "Stockerau"
+ },
+ "48.22493,16.82215": {
+  "km": 56.13,
+  "station": "Stockerau"
+ },
+ "48.22499,16.82231": {
+  "km": 56.14,
+  "station": "Stockerau"
+ },
+ "48.22550,16.69066": {
+  "km": 45.6,
+  "station": "Stockerau"
+ },
+ "48.22567,16.82118": {
+  "km": 56.06,
+  "station": "Stockerau"
+ },
+ "48.22587,16.47104": {
+  "km": 32.7,
+  "station": "Stockerau"
+ },
+ "48.22745,16.69997": {
+  "km": 46.62,
+  "station": "Stockerau"
+ },
+ "48.22884,16.82333": {
+  "km": 56.73,
+  "station": "Stockerau"
+ },
+ "48.22904,16.69719": {
+  "km": 46.48,
+  "station": "Stockerau"
+ },
+ "48.22942,16.89726": {
+  "km": 63.38,
+  "station": "Stockerau"
+ },
+ "48.22976,16.53771": {
+  "km": 41.15,
+  "station": "Stockerau"
+ },
+ "48.23087,16.20185": {
+  "km": 19.66,
+  "station": "Tulln an der Donau"
+ },
+ "48.23354,16.02702": {
+  "km": 9.52,
+  "station": "Tullnerfeld"
+ },
+ "48.23403,16.82086": {
+  "km": 57.29,
+  "station": "Stockerau"
+ },
+ "48.23445,16.81505": {
+  "km": 56.85,
+  "station": "Stockerau"
+ },
+ "48.23499,16.45316": {
+  "km": 29.2,
+  "station": "Stockerau"
+ },
+ "48.23657,16.82319": {
+  "km": 56.24,
+  "station": "Stockerau"
+ },
+ "48.23771,16.91898": {
+  "km": 69.04,
+  "station": "Stockerau"
+ },
+ "48.24051,16.00612": {
+  "km": 7.82,
+  "station": "Tullnerfeld"
+ },
+ "48.24221,15.84977": {
+  "km": 15.21,
+  "station": "Tullnerfeld"
+ },
+ "48.24327,16.87909": {
+  "km": 62.25,
+  "station": "Stockerau"
+ },
+ "48.24545,16.05638": {
+  "km": 9.87,
+  "station": "Tullnerfeld"
+ },
+ "48.24630,16.21754": {
+  "km": 21.82,
+  "station": "Tulln an der Donau"
+ },
+ "48.24740,16.00677": {
+  "km": 7.36,
+  "station": "Tullnerfeld"
+ },
+ "48.24798,16.26638": {
+  "km": 25.93,
+  "station": "Tulln an der Donau"
+ },
+ "48.24835,16.64208": {
+  "km": 40.87,
+  "station": "Stockerau"
+ },
+ "48.24854,16.48001": {
+  "km": 30.17,
+  "station": "Stockerau"
+ },
+ "48.24908,16.09422": {
+  "km": 12.48,
+  "station": "Tulln an der Donau"
+ },
+ "48.25081,16.08854": {
+  "km": 11.33,
+  "station": "Tulln an der Donau"
+ },
+ "48.25095,16.52531": {
+  "km": 32.91,
+  "station": "Stockerau"
+ },
+ "48.25097,16.00822": {
+  "km": 6.56,
+  "station": "Tullnerfeld"
+ },
+ "48.25124,16.86819": {
+  "km": 63.76,
+  "station": "Stockerau"
+ },
+ "48.25143,16.53467": {
+  "km": 39.91,
+  "station": "Stockerau"
+ },
+ "48.25180,16.91126": {
+  "km": 66.32,
+  "station": "Stockerau"
+ },
+ "48.25314,16.69348": {
+  "km": 45.83,
+  "station": "Stockerau"
+ },
+ "48.25335,16.91997": {
+  "km": 64.44,
+  "station": "Stockerau"
+ },
+ "48.25531,16.07122": {
+  "km": 9.73,
+  "station": "Tulln an der Donau"
+ },
+ "48.25558,16.91246": {
+  "km": 63.88,
+  "station": "Stockerau"
+ },
+ "48.25789,16.06640": {
+  "km": 9.83,
+  "station": "Tulln an der Donau"
+ },
+ "48.25802,16.49151": {
+  "km": 37.56,
+  "station": "Stockerau"
+ },
+ "48.25852,16.75494": {
+  "km": 48.93,
+  "station": "Stockerau"
+ },
+ "48.25908,16.08358": {
+  "km": 9.5,
+  "station": "Tulln an der Donau"
+ },
+ "48.25948,16.07792": {
+  "km": 9.75,
+  "station": "Tulln an der Donau"
+ },
+ "48.25976,16.70854": {
+  "km": 44.48,
+  "station": "Stockerau"
+ },
+ "48.26032,16.43295": {
+  "km": 26.57,
+  "station": "Stockerau"
+ },
+ "48.26210,16.77535": {
+  "km": 50.26,
+  "station": "Stockerau"
+ },
+ "48.26242,16.88926": {
+  "km": 63.99,
+  "station": "Stockerau"
+ },
+ "48.26273,16.73813": {
+  "km": 48.06,
+  "station": "Stockerau"
+ },
+ "48.26352,16.41601": {
+  "km": 25.39,
+  "station": "Stockerau"
+ },
+ "48.26438,16.41476": {
+  "km": 24.94,
+  "station": "Stockerau"
+ },
+ "48.26477,16.74862": {
+  "km": 48.42,
+  "station": "Stockerau"
+ },
+ "48.26504,16.70720": {
+  "km": 44.44,
+  "station": "Stockerau"
+ },
+ "48.26618,16.74754": {
+  "km": 48.51,
+  "station": "Stockerau"
+ },
+ "48.26667,15.99832": {
+  "km": 5.24,
+  "station": "Tullnerfeld"
+ },
+ "48.26727,16.88772": {
+  "km": 59.26,
+  "station": "Stockerau"
+ },
+ "48.26739,16.71374": {
+  "km": 45.01,
+  "station": "Stockerau"
+ },
+ "48.26841,15.95094": {
+  "km": 6.48,
+  "station": "Tullnerfeld"
+ },
+ "48.26891,16.76196": {
+  "km": 49.66,
+  "station": "Stockerau"
+ },
+ "48.27088,16.62313": {
+  "km": 37.71,
+  "station": "Stockerau"
+ },
+ "48.27093,16.62784": {
+  "km": 38.12,
+  "station": "Stockerau"
+ },
+ "48.27137,16.21863": {
+  "km": 17.58,
+  "station": "Tulln an der Donau"
+ },
+ "48.27140,16.75343": {
+  "km": 49.23,
+  "station": "Stockerau"
+ },
+ "48.27291,16.70801": {
+  "km": 46.15,
+  "station": "Stockerau"
+ },
+ "48.27432,16.39451": {
+  "km": 21.64,
+  "station": "Stockerau"
+ },
+ "48.27517,16.43685": {
+  "km": 26.85,
+  "station": "Stockerau"
+ },
+ "48.27609,16.91109": {
+  "km": 61.33,
+  "station": "Stockerau"
+ },
+ "48.27647,16.40874": {
+  "km": 24.91,
+  "station": "Stockerau"
+ },
+ "48.27676,16.20549": {
+  "km": 17.0,
+  "station": "Tulln an der Donau"
+ },
+ "48.27703,16.49812": {
+  "km": 32.9,
+  "station": "Stockerau"
+ },
+ "48.27707,16.91201": {
+  "km": 61.28,
+  "station": "Stockerau"
+ },
+ "48.27736,16.91054": {
+  "km": 61.17,
+  "station": "Stockerau"
+ },
+ "48.27787,16.90766": {
+  "km": 60.9,
+  "station": "Stockerau"
+ },
+ "48.27788,16.70855": {
+  "km": 46.43,
+  "station": "Stockerau"
+ },
+ "48.27850,16.11061": {
+  "km": 9.23,
+  "station": "Tulln an der Donau"
+ },
+ "48.27871,16.10337": {
+  "km": 7.8,
+  "station": "Tulln an der Donau"
+ },
+ "48.27872,16.62077": {
+  "km": 37.32,
+  "station": "Stockerau"
+ },
+ "48.27928,16.18681": {
+  "km": 15.08,
+  "station": "Tulln an der Donau"
+ },
+ "48.27977,16.28205": {
+  "km": 23.77,
+  "station": "Tulln an der Donau"
+ },
+ "48.27996,16.41785": {
+  "km": 25.87,
+  "station": "Stockerau"
+ },
+ "48.28120,16.41117": {
+  "km": 25.44,
+  "station": "Stockerau"
+ },
+ "48.28217,16.18411": {
+  "km": 12.74,
+  "station": "Tulln an der Donau"
+ },
+ "48.28254,16.42098": {
+  "km": 26.73,
+  "station": "Stockerau"
+ },
+ "48.28337,16.41866": {
+  "km": 26.15,
+  "station": "Stockerau"
+ },
+ "48.28342,16.11604": {
+  "km": 8.04,
+  "station": "Tulln an der Donau"
+ },
+ "48.28426,16.20026": {
+  "km": 15.2,
+  "station": "Tulln an der Donau"
+ },
+ "48.28430,16.00958": {
+  "km": 2.4,
+  "station": "Tullnerfeld"
+ },
+ "48.28457,16.40211": {
+  "km": 23.58,
+  "station": "Stockerau"
+ },
+ "48.28490,16.10419": {
+  "km": 8.36,
+  "station": "Tulln an der Donau"
+ },
+ "48.28532,16.48409": {
+  "km": 34.3,
+  "station": "Stockerau"
+ },
+ "48.28535,15.88664": {
+  "km": 9.46,
+  "station": "Tullnerfeld"
+ },
+ "48.28588,16.08644": {
+  "km": 6.05,
+  "station": "Tulln an der Donau"
+ },
+ "48.28611,16.28788": {
+  "km": 26.23,
+  "station": "Tulln an der Donau"
+ },
+ "48.28612,16.00794": {
+  "km": 2.41,
+  "station": "Tullnerfeld"
+ },
+ "48.28614,16.11445": {
+  "km": 7.65,
+  "station": "Tulln an der Donau"
+ },
+ "48.28707,16.29194": {
+  "km": 26.54,
+  "station": "Tulln an der Donau"
+ },
+ "48.28722,16.50255": {
+  "km": 34.55,
+  "station": "Stockerau"
+ },
+ "48.28742,15.94126": {
+  "km": 6.75,
+  "station": "Tullnerfeld"
+ },
+ "48.28833,16.29475": {
+  "km": 26.79,
+  "station": "Tulln an der Donau"
+ },
+ "48.28853,16.29480": {
+  "km": 26.8,
+  "station": "Tulln an der Donau"
+ },
+ "48.28859,16.19091": {
+  "km": 13.75,
+  "station": "Tulln an der Donau"
+ },
+ "48.28896,16.27579": {
+  "km": 24.4,
+  "station": "Stockerau"
+ },
+ "48.28896,16.27580": {
+  "km": 24.4,
+  "station": "Stockerau"
+ },
+ "48.29034,16.21140": {
+  "km": 17.44,
+  "station": "Tulln an der Donau"
+ },
+ "48.29295,16.84954": {
+  "km": 61.94,
+  "station": "Stockerau"
+ },
+ "48.29309,16.38929": {
+  "km": 21.92,
+  "station": "Stockerau"
+ },
+ "48.29342,16.12094": {
+  "km": 6.43,
+  "station": "Tulln an der Donau"
+ },
+ "48.29373,16.38709": {
+  "km": 21.94,
+  "station": "Stockerau"
+ },
+ "48.29379,16.28903": {
+  "km": 23.17,
+  "station": "Stockerau"
+ },
+ "48.29599,16.55685": {
+  "km": 31.86,
+  "station": "Stockerau"
+ },
+ "48.29599,16.66677": {
+  "km": 42.81,
+  "station": "Stockerau"
+ },
+ "48.29635,16.67317": {
+  "km": 43.07,
+  "station": "Stockerau"
+ },
+ "48.29801,16.15495": {
+  "km": 8.83,
+  "station": "Tulln an der Donau"
+ },
+ "48.29819,16.15681": {
+  "km": 8.73,
+  "station": "Tulln an der Donau"
+ },
+ "48.29835,16.56555": {
+  "km": 32.66,
+  "station": "Stockerau"
+ },
+ "48.29855,16.57539": {
+  "km": 33.45,
+  "station": "Stockerau"
+ },
+ "48.29909,16.56756": {
+  "km": 32.88,
+  "station": "Stockerau"
+ },
+ "48.29914,16.67357": {
+  "km": 43.33,
+  "station": "Stockerau"
+ },
+ "48.29930,16.56994": {
+  "km": 33.03,
+  "station": "Stockerau"
+ },
+ "48.29990,15.87631": {
+  "km": 11.03,
+  "station": "Tullnerfeld"
+ },
+ "48.29998,16.67053": {
+  "km": 43.44,
+  "station": "Stockerau"
+ },
+ "48.30004,16.68928": {
+  "km": 45.11,
+  "station": "Stockerau"
+ },
+ "48.30009,16.41303": {
+  "km": 24.5,
+  "station": "Stockerau"
+ },
+ "48.30063,16.21235": {
+  "km": 16.82,
+  "station": "Tulln an der Donau"
+ },
+ "48.30100,16.57355": {
+  "km": 33.33,
+  "station": "Stockerau"
+ },
+ "48.30137,16.56678": {
+  "km": 32.9,
+  "station": "Stockerau"
+ },
+ "48.30159,16.14271": {
+  "km": 7.02,
+  "station": "Tulln an der Donau"
+ },
+ "48.30166,16.40541": {
+  "km": 23.69,
+  "station": "Stockerau"
+ },
+ "48.30191,16.40976": {
+  "km": 24.38,
+  "station": "Stockerau"
+ },
+ "48.30195,16.15186": {
+  "km": 7.82,
+  "station": "Tulln an der Donau"
+ },
+ "48.30236,16.41021": {
+  "km": 24.06,
+  "station": "Stockerau"
+ },
+ "48.30259,15.80578": {
+  "km": 17.26,
+  "station": "Tullnerfeld"
+ },
+ "48.30264,16.81686": {
+  "km": 58.45,
+  "station": "Stockerau"
+ },
+ "48.30278,16.83564": {
+  "km": 58.22,
+  "station": "Stockerau"
+ },
+ "48.30287,16.57654": {
+  "km": 33.65,
+  "station": "Stockerau"
+ },
+ "48.30291,16.67988": {
+  "km": 43.93,
+  "station": "Stockerau"
+ },
+ "48.30311,16.82973": {
+  "km": 57.21,
+  "station": "Stockerau"
+ },
+ "48.30316,16.40810": {
+  "km": 24.11,
+  "station": "Stockerau"
+ },
+ "48.30322,16.14587": {
+  "km": 7.24,
+  "station": "Tulln an der Donau"
+ },
+ "48.30351,16.70069": {
+  "km": 46.52,
+  "station": "Stockerau"
+ },
+ "48.30380,16.27282": {
+  "km": 19.12,
+  "station": "Tulln an der Donau"
+ },
+ "48.30402,16.67546": {
+  "km": 44.15,
+  "station": "Stockerau"
+ },
+ "48.30406,15.94250": {
+  "km": 6.71,
+  "station": "Tullnerfeld"
+ },
+ "48.30407,16.05952": {
+  "km": 2.85,
+  "station": "Tulln an der Donau"
+ },
+ "48.30454,16.66946": {
+  "km": 44.29,
+  "station": "Stockerau"
+ },
+ "48.30464,16.69343": {
+  "km": 45.35,
+  "station": "Stockerau"
+ },
+ "48.30481,16.31981": {
+  "km": 19.23,
+  "station": "Stockerau"
+ },
+ "48.30492,16.30405": {
+  "km": 19.84,
+  "station": "Stockerau"
+ },
+ "48.30499,16.32376": {
+  "km": 18.93,
+  "station": "Stockerau"
+ },
+ "48.30501,15.86334": {
+  "km": 11.51,
+  "station": "Tullnerfeld"
+ },
+ "48.30590,16.56861": {
+  "km": 33.46,
+  "station": "Stockerau"
+ },
+ "48.30606,16.28824": {
+  "km": 19.73,
+  "station": "Tulln an der Donau"
+ },
+ "48.30610,16.25491": {
+  "km": 17.79,
+  "station": "Tulln an der Donau"
+ },
+ "48.30681,16.68308": {
+  "km": 44.89,
+  "station": "Stockerau"
+ },
+ "48.30697,16.82914": {
+  "km": 57.65,
+  "station": "Stockerau"
+ },
+ "48.30718,15.94511": {
+  "km": 7.26,
+  "station": "Tullnerfeld"
+ },
+ "48.30718,16.30533": {
+  "km": 19.66,
+  "station": "Stockerau"
+ },
+ "48.30733,16.28351": {
+  "km": 19.28,
+  "station": "Tulln an der Donau"
+ },
+ "48.30756,16.65902": {
+  "km": 40.63,
+  "station": "Stockerau"
+ },
+ "48.30757,16.64400": {
+  "km": 39.39,
+  "station": "Stockerau"
+ },
+ "48.30765,16.70181": {
+  "km": 46.18,
+  "station": "Stockerau"
+ },
+ "48.30767,16.30383": {
+  "km": 19.75,
+  "station": "Stockerau"
+ },
+ "48.30770,16.67175": {
+  "km": 42.16,
+  "station": "Stockerau"
+ },
+ "48.30772,16.63927": {
+  "km": 39.08,
+  "station": "Stockerau"
+ },
+ "48.30788,16.68931": {
+  "km": 44.81,
+  "station": "Stockerau"
+ },
+ "48.30806,16.70776": {
+  "km": 46.98,
+  "station": "Stockerau"
+ },
+ "48.30811,16.66070": {
+  "km": 40.77,
+  "station": "Stockerau"
+ },
+ "48.30869,16.65738": {
+  "km": 40.61,
+  "station": "Stockerau"
+ },
+ "48.30918,16.27670": {
+  "km": 18.72,
+  "station": "Tulln an der Donau"
+ },
+ "48.30991,16.57056": {
+  "km": 33.93,
+  "station": "Stockerau"
+ },
+ "48.30993,16.09427": {
+  "km": 3.44,
+  "station": "Tulln an der Donau"
+ },
+ "48.31000,16.02000": {
+  "km": 3.14,
+  "station": "Tullnerfeld"
+ },
+ "48.31052,16.25942": {
+  "km": 17.41,
+  "station": "Tulln an der Donau"
+ },
+ "48.31066,16.68920": {
+  "km": 45.32,
+  "station": "Stockerau"
+ },
+ "48.31120,16.63325": {
+  "km": 38.43,
+  "station": "Stockerau"
+ },
+ "48.31127,16.69804": {
+  "km": 45.7,
+  "station": "Stockerau"
+ },
+ "48.31134,16.24736": {
+  "km": 16.73,
+  "station": "Tulln an der Donau"
+ },
+ "48.31151,16.63103": {
+  "km": 38.47,
+  "station": "Stockerau"
+ },
+ "48.31172,16.30187": {
+  "km": 20.85,
+  "station": "Stockerau"
+ },
+ "48.31185,16.68585": {
+  "km": 45.38,
+  "station": "Stockerau"
+ },
+ "48.31198,16.64016": {
+  "km": 39.0,
+  "station": "Stockerau"
+ },
+ "48.31243,16.18387": {
+  "km": 10.64,
+  "station": "Tulln an der Donau"
+ },
+ "48.31276,16.34932": {
+  "km": 16.32,
+  "station": "Stockerau"
+ },
+ "48.31288,16.66624": {
+  "km": 41.12,
+  "station": "Stockerau"
+ },
+ "48.31411,16.67086": {
+  "km": 41.35,
+  "station": "Stockerau"
+ },
+ "48.31448,16.63500": {
+  "km": 38.36,
+  "station": "Stockerau"
+ },
+ "48.31467,16.17722": {
+  "km": 10.29,
+  "station": "Tulln an der Donau"
+ },
+ "48.31517,16.06755": {
+  "km": 2.33,
+  "station": "Tulln an der Donau"
+ },
+ "48.31526,16.66538": {
+  "km": 40.72,
+  "station": "Stockerau"
+ },
+ "48.31566,16.67178": {
+  "km": 41.41,
+  "station": "Stockerau"
+ },
+ "48.31596,16.66682": {
+  "km": 40.8,
+  "station": "Stockerau"
+ },
+ "48.31602,16.66261": {
+  "km": 40.45,
+  "station": "Stockerau"
+ },
+ "48.31629,16.63619": {
+  "km": 38.28,
+  "station": "Stockerau"
+ },
+ "48.31640,16.17804": {
+  "km": 10.56,
+  "station": "Tulln an der Donau"
+ },
+ "48.31650,16.67024": {
+  "km": 41.14,
+  "station": "Stockerau"
+ },
+ "48.31653,16.62587": {
+  "km": 37.94,
+  "station": "Stockerau"
+ },
+ "48.31667,16.58094": {
+  "km": 35.14,
+  "station": "Stockerau"
+ },
+ "48.31687,16.66240": {
+  "km": 40.44,
+  "station": "Stockerau"
+ },
+ "48.31739,16.21760": {
+  "km": 13.86,
+  "station": "Tulln an der Donau"
+ },
+ "48.31739,16.64415": {
+  "km": 38.86,
+  "station": "Stockerau"
+ },
+ "48.31749,16.21396": {
+  "km": 13.53,
+  "station": "Tulln an der Donau"
+ },
+ "48.31770,16.58977": {
+  "km": 36.15,
+  "station": "Stockerau"
+ },
+ "48.31772,16.70283": {
+  "km": 46.31,
+  "station": "Stockerau"
+ },
+ "48.31801,16.57974": {
+  "km": 35.08,
+  "station": "Stockerau"
+ },
+ "48.31846,16.64074": {
+  "km": 38.84,
+  "station": "Stockerau"
+ },
+ "48.31863,16.25223": {
+  "km": 17.3,
+  "station": "Tulln an der Donau"
+ },
+ "48.31871,16.67791": {
+  "km": 42.56,
+  "station": "Stockerau"
+ },
+ "48.31908,15.81813": {
+  "km": 15.3,
+  "station": "Tullnerfeld"
+ },
+ "48.31911,16.66422": {
+  "km": 40.69,
+  "station": "Stockerau"
+ },
+ "48.31919,16.66530": {
+  "km": 40.76,
+  "station": "Stockerau"
+ },
+ "48.31940,16.66345": {
+  "km": 40.51,
+  "station": "Stockerau"
+ },
+ "48.31945,16.68247": {
+  "km": 42.69,
+  "station": "Stockerau"
+ },
+ "48.31980,16.02680": {
+  "km": 4.4,
+  "station": "Tullnerfeld"
+ },
+ "48.31988,16.64181": {
+  "km": 38.97,
+  "station": "Stockerau"
+ },
+ "48.31992,16.68018": {
+  "km": 42.63,
+  "station": "Stockerau"
+ },
+ "48.32007,16.67220": {
+  "km": 41.16,
+  "station": "Stockerau"
+ },
+ "48.32014,16.64971": {
+  "km": 39.56,
+  "station": "Stockerau"
+ },
+ "48.32026,16.65125": {
+  "km": 39.54,
+  "station": "Stockerau"
+ },
+ "48.32095,15.81644": {
+  "km": 15.4,
+  "station": "Tullnerfeld"
+ },
+ "48.32133,15.80862": {
+  "km": 16.15,
+  "station": "Tullnerfeld"
+ },
+ "48.32133,16.64498": {
+  "km": 39.52,
+  "station": "Stockerau"
+ },
+ "48.32143,16.67279": {
+  "km": 41.08,
+  "station": "Stockerau"
+ },
+ "48.32175,16.31277": {
+  "km": 20.02,
+  "station": "Stockerau"
+ },
+ "48.32211,16.14061": {
+  "km": 8.82,
+  "station": "Tulln an der Donau"
+ },
+ "48.32231,16.63644": {
+  "km": 39.13,
+  "station": "Stockerau"
+ },
+ "48.32255,16.64358": {
+  "km": 39.47,
+  "station": "Stockerau"
+ },
+ "48.32267,16.66419": {
+  "km": 40.61,
+  "station": "Stockerau"
+ },
+ "48.32299,16.66972": {
+  "km": 41.11,
+  "station": "Stockerau"
+ },
+ "48.32397,16.64172": {
+  "km": 39.76,
+  "station": "Stockerau"
+ },
+ "48.32474,16.17900": {
+  "km": 11.54,
+  "station": "Tulln an der Donau"
+ },
+ "48.32487,16.07416": {
+  "km": 1.21,
+  "station": "Tulln an der Donau"
+ },
+ "48.32505,16.67437": {
+  "km": 41.97,
+  "station": "Stockerau"
+ },
+ "48.32521,16.07706": {
+  "km": 2.45,
+  "station": "Tulln an der Donau"
+ },
+ "48.32550,16.17550": {
+  "km": 10.96,
+  "station": "Tulln an der Donau"
+ },
+ "48.32561,15.82329": {
+  "km": 16.16,
+  "station": "Tullnerfeld"
+ },
+ "48.32601,16.04462": {
+  "km": 1.87,
+  "station": "Tulln an der Donau"
+ },
+ "48.32611,16.67302": {
+  "km": 41.99,
+  "station": "Stockerau"
+ },
+ "48.32615,16.04568": {
+  "km": 1.76,
+  "station": "Tulln an der Donau"
+ },
+ "48.32642,16.70620": {
+  "km": 47.27,
+  "station": "Stockerau"
+ },
+ "48.32913,16.67671": {
+  "km": 42.56,
+  "station": "Stockerau"
+ },
+ "48.32925,15.97875": {
+  "km": 6.06,
+  "station": "Tullnerfeld"
+ },
+ "48.32930,16.66959": {
+  "km": 43.2,
+  "station": "Stockerau"
+ },
+ "48.32932,16.05121": {
+  "km": 1.23,
+  "station": "Tulln an der Donau"
+ },
+ "48.32935,16.85396": {
+  "km": 56.2,
+  "station": "Stockerau"
+ },
+ "48.33097,16.21197": {
+  "km": 13.53,
+  "station": "Tulln an der Donau"
+ },
+ "48.33117,16.05179": {
+  "km": 1.46,
+  "station": "Tulln an der Donau"
+ },
+ "48.33170,16.10772": {
+  "km": 5.06,
+  "station": "Tulln an der Donau"
+ },
+ "48.33177,16.14313": {
+  "km": 7.77,
+  "station": "Tulln an der Donau"
+ },
+ "48.33180,15.89913": {
+  "km": 11.49,
+  "station": "Tullnerfeld"
+ },
+ "48.33224,16.22141": {
+  "km": 14.19,
+  "station": "Tulln an der Donau"
+ },
+ "48.33228,16.12399": {
+  "km": 6.19,
+  "station": "Tulln an der Donau"
+ },
+ "48.33280,16.20961": {
+  "km": 13.8,
+  "station": "Tulln an der Donau"
+ },
+ "48.33288,16.15539": {
+  "km": 8.72,
+  "station": "Tulln an der Donau"
+ },
+ "48.33330,16.14757": {
+  "km": 9.48,
+  "station": "Tulln an der Donau"
+ },
+ "48.33352,16.15613": {
+  "km": 8.84,
+  "station": "Tulln an der Donau"
+ },
+ "48.33410,16.04999": {
+  "km": 2.16,
+  "station": "Tulln an der Donau"
+ },
+ "48.33630,15.91954": {
+  "km": 11.37,
+  "station": "Tullnerfeld"
+ },
+ "48.33644,16.22600": {
+  "km": 15.01,
+  "station": "Tulln an der Donau"
+ },
+ "48.33703,16.73684": {
+  "km": 46.58,
+  "station": "Stockerau"
+ },
+ "48.33741,16.78808": {
+  "km": 50.75,
+  "station": "Stockerau"
+ },
+ "48.33749,16.14957": {
+  "km": 9.45,
+  "station": "Tulln an der Donau"
+ },
+ "48.33772,16.20349": {
+  "km": 14.47,
+  "station": "Tulln an der Donau"
+ },
+ "48.33790,16.76793": {
+  "km": 49.0,
+  "station": "Stockerau"
+ },
+ "48.33849,16.72416": {
+  "km": 45.49,
+  "station": "Stockerau"
+ },
+ "48.33910,16.20865": {
+  "km": 14.47,
+  "station": "Tulln an der Donau"
+ },
+ "48.33935,16.73848": {
+  "km": 46.48,
+  "station": "Stockerau"
+ },
+ "48.33937,16.72408": {
+  "km": 46.19,
+  "station": "Stockerau"
+ },
+ "48.33995,16.23334": {
+  "km": 15.29,
+  "station": "Tulln an der Donau"
+ },
+ "48.34002,16.73913": {
+  "km": 46.56,
+  "station": "Stockerau"
+ },
+ "48.34050,15.90178": {
+  "km": 12.83,
+  "station": "Tullnerfeld"
+ },
+ "48.34056,15.84697": {
+  "km": 15.45,
+  "station": "Tullnerfeld"
+ },
+ "48.34067,16.71754": {
+  "km": 45.2,
+  "station": "Stockerau"
+ },
+ "48.34077,16.79842": {
+  "km": 51.15,
+  "station": "Stockerau"
+ },
+ "48.34102,16.24394": {
+  "km": 16.68,
+  "station": "Tulln an der Donau"
+ },
+ "48.34127,16.83591": {
+  "km": 54.0,
+  "station": "Stockerau"
+ },
+ "48.34149,16.23135": {
+  "km": 15.47,
+  "station": "Tulln an der Donau"
+ },
+ "48.34149,16.72694": {
+  "km": 45.95,
+  "station": "Stockerau"
+ },
+ "48.34153,16.22477": {
+  "km": 15.86,
+  "station": "Tulln an der Donau"
+ },
+ "48.34268,15.90428": {
+  "km": 12.98,
+  "station": "Tullnerfeld"
+ },
+ "48.34386,16.71984": {
+  "km": 45.68,
+  "station": "Stockerau"
+ },
+ "48.34469,16.23984": {
+  "km": 16.01,
+  "station": "Tulln an der Donau"
+ },
+ "48.34506,16.72077": {
+  "km": 45.82,
+  "station": "Stockerau"
+ },
+ "48.34532,16.72505": {
+  "km": 46.1,
+  "station": "Stockerau"
+ },
+ "48.34542,16.25607": {
+  "km": 18.1,
+  "station": "Tulln an der Donau"
+ },
+ "48.34563,15.83933": {
+  "km": 16.43,
+  "station": "Tullnerfeld"
+ },
+ "48.34615,16.77505": {
+  "km": 49.68,
+  "station": "Stockerau"
+ },
+ "48.34644,16.24130": {
+  "km": 16.25,
+  "station": "Tulln an der Donau"
+ },
+ "48.34768,16.57060": {
+  "km": 31.46,
+  "station": "Stockerau"
+ },
+ "48.34857,16.75410": {
+  "km": 49.42,
+  "station": "Stockerau"
+ },
+ "48.34945,16.27636": {
+  "km": 18.96,
+  "station": "Tulln an der Donau"
+ },
+ "48.34967,16.75988": {
+  "km": 49.5,
+  "station": "Stockerau"
+ },
+ "48.35009,16.32764": {
+  "km": 12.13,
+  "station": "Stockerau"
+ },
+ "48.35017,16.57086": {
+  "km": 30.93,
+  "station": "Stockerau"
+ },
+ "48.35295,16.28111": {
+  "km": 19.47,
+  "station": "Tulln an der Donau"
+ },
+ "48.35342,16.77230": {
+  "km": 49.77,
+  "station": "Stockerau"
+ },
+ "48.35345,16.27372": {
+  "km": 19.18,
+  "station": "Tulln an der Donau"
+ },
+ "48.35950,16.46434": {
+  "km": 22.03,
+  "station": "Stockerau"
+ },
+ "48.35962,16.54445": {
+  "km": 28.39,
+  "station": "Stockerau"
+ },
+ "48.36018,16.37328": {
+  "km": 14.32,
+  "station": "Stockerau"
+ },
+ "48.36085,16.64828": {
+  "km": 36.68,
+  "station": "Stockerau"
+ },
+ "48.36365,16.53842": {
+  "km": 27.54,
+  "station": "Stockerau"
+ },
+ "48.36373,16.53060": {
+  "km": 26.93,
+  "station": "Stockerau"
+ },
+ "48.36396,16.70350": {
+  "km": 40.99,
+  "station": "Stockerau"
+ },
+ "48.36500,15.99500": {
+  "km": 9.58,
+  "station": "Tulln an der Donau"
+ },
+ "48.36500,16.58840": {
+  "km": 33.17,
+  "station": "Stockerau"
+ },
+ "48.36576,16.02472": {
+  "km": 7.29,
+  "station": "Tulln an der Donau"
+ },
+ "48.36608,16.09744": {
+  "km": 9.49,
+  "station": "Tulln an der Donau"
+ },
+ "48.36779,16.53689": {
+  "km": 28.57,
+  "station": "Stockerau"
+ },
+ "48.36936,16.05337": {
+  "km": 5.91,
+  "station": "Tulln an der Donau"
+ },
+ "48.37039,16.52570": {
+  "km": 28.05,
+  "station": "Stockerau"
+ },
+ "48.37336,16.52102": {
+  "km": 27.73,
+  "station": "Stockerau"
+ },
+ "48.37631,16.70652": {
+  "km": 41.35,
+  "station": "Stockerau"
+ },
+ "48.37827,16.16895": {
+  "km": 13.5,
+  "station": "Tulln an der Donau"
+ },
+ "48.37904,16.82891": {
+  "km": 54.77,
+  "station": "Stockerau"
+ },
+ "48.37998,16.62746": {
+  "km": 36.62,
+  "station": "Stockerau"
+ },
+ "48.38099,16.72756": {
+  "km": 43.39,
+  "station": "Stockerau"
+ },
+ "48.38275,16.22773": {
+  "km": 1.44,
+  "station": "Stockerau"
+ },
+ "48.38324,16.44732": {
+  "km": 21.15,
+  "station": "Stockerau"
+ },
+ "48.38404,16.83170": {
+  "km": 55.39,
+  "station": "Stockerau"
+ },
+ "48.38439,16.73590": {
+  "km": 43.79,
+  "station": "Stockerau"
+ },
+ "48.38461,16.20763": {
+  "km": 0.56,
+  "station": "Stockerau"
+ },
+ "48.38599,16.73801": {
+  "km": 44.36,
+  "station": "Stockerau"
+ },
+ "48.38608,16.73907": {
+  "km": 44.41,
+  "station": "Stockerau"
+ },
+ "48.38691,16.44004": {
+  "km": 20.77,
+  "station": "Stockerau"
+ },
+ "48.38692,16.22304": {
+  "km": 1.18,
+  "station": "Stockerau"
+ },
+ "48.38768,16.83901": {
+  "km": 56.17,
+  "station": "Stockerau"
+ },
+ "48.38803,16.52240": {
+  "km": 30.17,
+  "station": "Stockerau"
+ },
+ "48.38828,16.53838": {
+  "km": 31.54,
+  "station": "Stockerau"
+ },
+ "48.38840,16.22774": {
+  "km": 1.49,
+  "station": "Stockerau"
+ },
+ "48.38873,16.46750": {
+  "km": 24.36,
+  "station": "Stockerau"
+ },
+ "48.38875,16.37738": {
+  "km": 17.12,
+  "station": "Stockerau"
+ },
+ "48.38876,15.94325": {
+  "km": 14.25,
+  "station": "Tulln an der Donau"
+ },
+ "48.38891,15.95912": {
+  "km": 13.67,
+  "station": "Tulln an der Donau"
+ },
+ "48.38895,16.41105": {
+  "km": 18.85,
+  "station": "Stockerau"
+ },
+ "48.38926,16.18416": {
+  "km": 2.48,
+  "station": "Stockerau"
+ },
+ "48.38976,15.86862": {
+  "km": 22.48,
+  "station": "Tulln an der Donau"
+ },
+ "48.39026,16.10798": {
+  "km": 9.22,
+  "station": "Stockerau"
+ },
+ "48.39034,16.72364": {
+  "km": 44.62,
+  "station": "Stockerau"
+ },
+ "48.39231,15.92114": {
+  "km": 17.86,
+  "station": "Tulln an der Donau"
+ },
+ "48.39263,16.82440": {
+  "km": 52.09,
+  "station": "Stockerau"
+ },
+ "48.39270,16.15540": {
+  "km": 4.8,
+  "station": "Stockerau"
+ },
+ "48.39311,16.10324": {
+  "km": 8.78,
+  "station": "Stockerau"
+ },
+ "48.39335,16.11795": {
+  "km": 7.68,
+  "station": "Stockerau"
+ },
+ "48.39352,16.38530": {
+  "km": 17.21,
+  "station": "Stockerau"
+ },
+ "48.39442,16.21817": {
+  "km": 2.13,
+  "station": "Stockerau"
+ },
+ "48.39447,16.72698": {
+  "km": 44.55,
+  "station": "Stockerau"
+ },
+ "48.39563,16.80663": {
+  "km": 52.07,
+  "station": "Stockerau"
+ },
+ "48.39616,16.82946": {
+  "km": 57.23,
+  "station": "Stockerau"
+ },
+ "48.39764,16.49306": {
+  "km": 30.15,
+  "station": "Stockerau"
+ },
+ "48.39769,16.79142": {
+  "km": 50.96,
+  "station": "Stockerau"
+ },
+ "48.40030,15.97850": {
+  "km": 13.81,
+  "station": "Tulln an der Donau"
+ },
+ "48.40260,16.02194": {
+  "km": 13.3,
+  "station": "Tulln an der Donau"
+ },
+ "48.40261,15.79136": {
+  "km": 30.28,
+  "station": "Tulln an der Donau"
+ },
+ "48.40305,16.79728": {
+  "km": 51.75,
+  "station": "Stockerau"
+ },
+ "48.40403,16.48596": {
+  "km": 27.44,
+  "station": "Stockerau"
+ },
+ "48.40761,15.77591": {
+  "km": 28.78,
+  "station": "Tulln an der Donau"
+ },
+ "48.40888,15.94834": {
+  "km": 22.82,
+  "station": "Tulln an der Donau"
+ },
+ "48.40958,15.78209": {
+  "km": 29.02,
+  "station": "Tulln an der Donau"
+ },
+ "48.41008,16.51515": {
+  "km": 31.91,
+  "station": "Stockerau"
+ },
+ "48.41093,16.50717": {
+  "km": 32.6,
+  "station": "Stockerau"
+ },
+ "48.41098,16.62212": {
+  "km": 46.82,
+  "station": "Stockerau"
+ },
+ "48.41168,16.50343": {
+  "km": 30.77,
+  "station": "Stockerau"
+ },
+ "48.41180,15.78357": {
+  "km": 29.6,
+  "station": "Tulln an der Donau"
+ },
+ "48.41273,16.84256": {
+  "km": 59.08,
+  "station": "Stockerau"
+ },
+ "48.41390,16.84696": {
+  "km": 59.11,
+  "station": "Stockerau"
+ },
+ "48.41447,16.63118": {
+  "km": 46.1,
+  "station": "Stockerau"
+ },
+ "48.41488,16.40510": {
+  "km": 19.85,
+  "station": "Stockerau"
+ },
+ "48.41504,16.63466": {
+  "km": 45.74,
+  "station": "Stockerau"
+ },
+ "48.41710,16.64134": {
+  "km": 46.31,
+  "station": "Stockerau"
+ },
+ "48.41756,16.62827": {
+  "km": 45.65,
+  "station": "Stockerau"
+ },
+ "48.42122,16.62091": {
+  "km": 45.75,
+  "station": "Stockerau"
+ },
+ "48.42129,16.28065": {
+  "km": 10.1,
+  "station": "Stockerau"
+ },
+ "48.42474,16.48057": {
+  "km": 26.62,
+  "station": "Stockerau"
+ },
+ "48.42533,16.17440": {
+  "km": 6.12,
+  "station": "Stockerau"
+ },
+ "48.42648,16.16935": {
+  "km": 6.75,
+  "station": "Stockerau"
+ },
+ "48.42670,15.90000": {
+  "km": 23.71,
+  "station": "Tulln an der Donau"
+ },
+ "48.42792,16.42597": {
+  "km": 23.43,
+  "station": "Stockerau"
+ },
+ "48.42819,16.16921": {
+  "km": 6.67,
+  "station": "Stockerau"
+ },
+ "48.42847,16.42852": {
+  "km": 23.42,
+  "station": "Stockerau"
+ },
+ "48.42995,15.83377": {
+  "km": 26.1,
+  "station": "Tulln an der Donau"
+ },
+ "48.43000,15.90000": {
+  "km": 24.06,
+  "station": "Tulln an der Donau"
+ },
+ "48.43173,15.84770": {
+  "km": 25.71,
+  "station": "Tulln an der Donau"
+ },
+ "48.43220,16.40660": {
+  "km": 21.93,
+  "station": "Stockerau"
+ },
+ "48.43282,16.41793": {
+  "km": 22.46,
+  "station": "Stockerau"
+ },
+ "48.43434,16.42330": {
+  "km": 22.92,
+  "station": "Stockerau"
+ },
+ "48.43498,16.15527": {
+  "km": 10.29,
+  "station": "Stockerau"
+ },
+ "48.43730,15.84841": {
+  "km": 27.64,
+  "station": "Tulln an der Donau"
+ },
+ "48.43771,16.40995": {
+  "km": 22.46,
+  "station": "Stockerau"
+ },
+ "48.43781,15.81944": {
+  "km": 28.21,
+  "station": "Tulln an der Donau"
+ },
+ "48.43804,15.81861": {
+  "km": 28.14,
+  "station": "Tulln an der Donau"
+ },
+ "48.43855,16.07666": {
+  "km": 13.97,
+  "station": "Stockerau"
+ },
+ "48.43898,15.87841": {
+  "km": 27.28,
+  "station": "Tulln an der Donau"
+ },
+ "48.44056,15.78215": {
+  "km": 30.54,
+  "station": "Tulln an der Donau"
+ },
+ "48.44443,16.53775": {
+  "km": 37.34,
+  "station": "Stockerau"
+ },
+ "48.44530,15.85782": {
+  "km": 28.84,
+  "station": "Tulln an der Donau"
+ },
+ "48.44534,16.48629": {
+  "km": 30.31,
+  "station": "Stockerau"
+ },
+ "48.44604,15.85960": {
+  "km": 29.54,
+  "station": "Tulln an der Donau"
+ },
+ "48.44741,16.49335": {
+  "km": 30.59,
+  "station": "Stockerau"
+ },
+ "48.44848,16.49231": {
+  "km": 30.7,
+  "station": "Stockerau"
+ },
+ "48.44888,16.49425": {
+  "km": 30.77,
+  "station": "Stockerau"
+ },
+ "48.44915,16.30036": {
+  "km": 11.8,
+  "station": "Stockerau"
+ },
+ "48.44924,16.49070": {
+  "km": 30.82,
+  "station": "Stockerau"
+ },
+ "48.45043,15.99227": {
+  "km": 21.39,
+  "station": "Stockerau"
+ },
+ "48.45218,16.53033": {
+  "km": 37.01,
+  "station": "Stockerau"
+ },
+ "48.45919,16.20972": {
+  "km": 9.48,
+  "station": "Stockerau"
+ },
+ "48.45935,16.40034": {
+  "km": 20.33,
+  "station": "Stockerau"
+ },
+ "48.46133,16.36282": {
+  "km": 17.16,
+  "station": "Stockerau"
+ },
+ "48.46151,16.27598": {
+  "km": 11.54,
+  "station": "Stockerau"
+ },
+ "48.46214,16.35510": {
+  "km": 16.98,
+  "station": "Stockerau"
+ },
+ "48.46240,15.81772": {
+  "km": 31.61,
+  "station": "Tulln an der Donau"
+ },
+ "48.46280,16.15549": {
+  "km": 10.77,
+  "station": "Stockerau"
+ },
+ "48.46563,15.97898": {
+  "km": 21.2,
+  "station": "Stockerau"
+ },
+ "48.46827,16.43551": {
+  "km": 25.03,
+  "station": "Stockerau"
+ },
+ "48.46898,16.52593": {
+  "km": 39.18,
+  "station": "Stockerau"
+ },
+ "48.47100,15.98200": {
+  "km": 20.52,
+  "station": "Stockerau"
+ },
+ "48.47118,15.98346": {
+  "km": 20.62,
+  "station": "Stockerau"
+ },
+ "48.47140,15.80984": {
+  "km": 32.25,
+  "station": "Tulln an der Donau"
+ },
+ "48.47176,16.29845": {
+  "km": 12.73,
+  "station": "Stockerau"
+ },
+ "48.47309,15.98385": {
+  "km": 20.94,
+  "station": "Stockerau"
+ },
+ "48.47387,16.36980": {
+  "km": 19.92,
+  "station": "Stockerau"
+ },
+ "48.47427,16.58979": {
+  "km": 40.97,
+  "station": "Stockerau"
+ },
+ "48.47428,15.99211": {
+  "km": 21.42,
+  "station": "Stockerau"
+ },
+ "48.47509,16.40618": {
+  "km": 21.97,
+  "station": "Stockerau"
+ },
+ "48.47713,16.58953": {
+  "km": 42.03,
+  "station": "Stockerau"
+ },
+ "48.47804,16.38355": {
+  "km": 20.34,
+  "station": "Stockerau"
+ },
+ "48.47813,15.98049": {
+  "km": 21.41,
+  "station": "Stockerau"
+ },
+ "48.47814,16.47772": {
+  "km": 28.25,
+  "station": "Stockerau"
+ },
+ "48.47845,16.51114": {
+  "km": 40.64,
+  "station": "Stockerau"
+ },
+ "48.47888,16.47860": {
+  "km": 28.21,
+  "station": "Stockerau"
+ },
+ "48.47921,15.97286": {
+  "km": 21.8,
+  "station": "Stockerau"
+ },
+ "48.47994,16.14136": {
+  "km": 17.52,
+  "station": "Stockerau"
+ },
+ "48.48053,16.37983": {
+  "km": 20.81,
+  "station": "Stockerau"
+ },
+ "48.48189,15.98905": {
+  "km": 23.96,
+  "station": "Stockerau"
+ },
+ "48.48362,16.14049": {
+  "km": 17.48,
+  "station": "Stockerau"
+ },
+ "48.48592,16.59180": {
+  "km": 43.15,
+  "station": "Stockerau"
+ },
+ "48.48613,16.24192": {
+  "km": 13.22,
+  "station": "Stockerau"
+ },
+ "48.48728,16.54943": {
+  "km": 42.8,
+  "station": "Stockerau"
+ },
+ "48.48742,16.55264": {
+  "km": 42.53,
+  "station": "Stockerau"
+ },
+ "48.48931,15.87028": {
+  "km": 33.38,
+  "station": "Tulln an der Donau"
+ },
+ "48.49511,16.59024": {
+  "km": 44.84,
+  "station": "Stockerau"
+ },
+ "48.49817,16.49103": {
+  "km": 31.98,
+  "station": "Stockerau"
+ },
+ "48.49835,16.55287": {
+  "km": 42.84,
+  "station": "Stockerau"
+ },
+ "48.49963,16.51379": {
+  "km": 46.1,
+  "station": "Stockerau"
+ },
+ "48.49986,16.10690": {
+  "km": 22.35,
+  "station": "Stockerau"
+ },
+ "48.50036,16.58944": {
+  "km": 44.53,
+  "station": "Stockerau"
+ },
+ "48.50053,16.21077": {
+  "km": 16.6,
+  "station": "Stockerau"
+ },
+ "48.50085,16.50139": {
+  "km": 32.17,
+  "station": "Stockerau"
+ },
+ "48.50165,16.41225": {
+  "km": 24.58,
+  "station": "Stockerau"
+ },
+ "48.50238,16.62416": {
+  "km": 47.96,
+  "station": "Stockerau"
+ },
+ "48.50288,16.48688": {
+  "km": 48.56,
+  "station": "Stockerau"
+ },
+ "48.50727,16.07040": {
+  "km": 23.22,
+  "station": "Stockerau"
+ },
+ "48.51207,16.06728": {
+  "km": 22.74,
+  "station": "Stockerau"
+ },
+ "48.51242,16.61950": {
+  "km": 46.74,
+  "station": "Stockerau"
+ },
+ "48.51499,16.62218": {
+  "km": 46.51,
+  "station": "Stockerau"
+ },
+ "48.51572,16.62495": {
+  "km": 46.13,
+  "station": "Stockerau"
+ },
+ "48.52206,16.09043": {
+  "km": 21.93,
+  "station": "Stockerau"
+ },
+ "48.52596,16.62289": {
+  "km": 46.89,
+  "station": "Stockerau"
+ },
+ "48.52599,16.35942": {
+  "km": 22.93,
+  "station": "Stockerau"
+ },
+ "48.52647,15.91230": {
+  "km": 29.99,
+  "station": "Stockerau"
+ },
+ "48.52717,15.92856": {
+  "km": 28.85,
+  "station": "Stockerau"
+ },
+ "48.52820,16.36281": {
+  "km": 23.45,
+  "station": "Stockerau"
+ },
+ "48.52881,16.04143": {
+  "km": 25.55,
+  "station": "Stockerau"
+ },
+ "48.53113,15.93661": {
+  "km": 29.6,
+  "station": "Stockerau"
+ },
+ "48.53558,15.92952": {
+  "km": 30.09,
+  "station": "Stockerau"
+ },
+ "48.54199,16.35838": {
+  "km": 25.08,
+  "station": "Stockerau"
+ },
+ "48.54544,16.04478": {
+  "km": 27.77,
+  "station": "Stockerau"
+ },
+ "48.54597,16.08171": {
+  "km": 25.54,
+  "station": "Stockerau"
+ },
+ "48.54725,16.08407": {
+  "km": 25.61,
+  "station": "Stockerau"
+ },
+ "48.54817,16.07276": {
+  "km": 26.36,
+  "station": "Stockerau"
+ },
+ "48.54899,16.08333": {
+  "km": 25.34,
+  "station": "Stockerau"
+ },
+ "48.55030,16.08054": {
+  "km": 25.26,
+  "station": "Stockerau"
+ },
+ "48.55082,16.08121": {
+  "km": 25.33,
+  "station": "Stockerau"
+ },
+ "48.55092,16.10194": {
+  "km": 28.52,
+  "station": "Stockerau"
+ },
+ "48.55145,16.08431": {
+  "km": 25.64,
+  "station": "Stockerau"
+ },
+ "48.55294,16.07888": {
+  "km": 25.59,
+  "station": "Stockerau"
+ },
+ "48.55671,16.08178": {
+  "km": 26.06,
+  "station": "Stockerau"
+ },
+ "48.55825,16.08628": {
+  "km": 26.58,
+  "station": "Stockerau"
+ },
+ "48.56009,15.95903": {
+  "km": 34.83,
+  "station": "Tulln an der Donau"
+ },
+ "48.56021,16.09579": {
+  "km": 27.79,
+  "station": "Stockerau"
+ },
+ "48.56142,16.07786": {
+  "km": 26.59,
+  "station": "Stockerau"
+ },
+ "48.56144,16.07568": {
+  "km": 27.25,
+  "station": "Stockerau"
+ },
+ "48.56191,16.07476": {
+  "km": 27.46,
+  "station": "Stockerau"
+ },
+ "48.56254,16.07980": {
+  "km": 26.56,
+  "station": "Stockerau"
+ },
+ "48.56257,16.07872": {
+  "km": 26.64,
+  "station": "Stockerau"
+ },
+ "48.56264,16.08771": {
+  "km": 27.12,
+  "station": "Stockerau"
+ },
+ "48.56265,16.08490": {
+  "km": 26.86,
+  "station": "Stockerau"
+ },
+ "48.56578,16.08386": {
+  "km": 27.1,
+  "station": "Stockerau"
+ },
+ "48.56596,16.08501": {
+  "km": 27.28,
+  "station": "Stockerau"
+ },
+ "48.56679,16.11925": {
+  "km": 30.07,
+  "station": "Stockerau"
+ },
+ "48.56753,16.11011": {
+  "km": 29.79,
+  "station": "Stockerau"
+ },
+ "48.56782,16.11227": {
+  "km": 29.66,
+  "station": "Stockerau"
+ },
+ "48.56967,16.05606": {
+  "km": 28.86,
+  "station": "Stockerau"
+ },
+ "48.57147,16.18494": {
+  "km": 27.73,
+  "station": "Stockerau"
+ },
+ "48.57441,16.06200": {
+  "km": 30.75,
+  "station": "Stockerau"
+ },
+ "48.57859,16.14667": {
+  "km": 33.55,
+  "station": "Stockerau"
+ },
+ "48.58652,16.09696": {
+  "km": 29.75,
+  "station": "Stockerau"
+ },
+ "48.60558,16.06253": {
+  "km": 31.86,
+  "station": "Stockerau"
+ },
+ "48.60892,15.93842": {
+  "km": 39.01,
+  "station": "Stockerau"
+ },
+ "48.62009,16.11293": {
+  "km": 37.55,
+  "station": "Stockerau"
+ },
+ "48.62647,16.19093": {
+  "km": 38.45,
+  "station": "Stockerau"
+ },
+ "48.63192,16.10776": {
+  "km": 37.18,
+  "station": "Stockerau"
+ },
+ "48.63491,15.93538": {
+  "km": 42.54,
+  "station": "Stockerau"
+ },
+ "48.64085,16.08460": {
+  "km": 38.16,
+  "station": "Stockerau"
+ },
+ "48.64140,16.22510": {
+  "km": 32.82,
+  "station": "Stockerau"
+ },
+ "48.64214,16.05921": {
+  "km": 38.41,
+  "station": "Stockerau"
+ },
+ "48.64521,16.12884": {
+  "km": 39.41,
+  "station": "Stockerau"
+ },
+ "48.64609,16.12820": {
+  "km": 39.47,
+  "station": "Stockerau"
+ },
+ "48.64714,16.04425": {
+  "km": 38.35,
+  "station": "Stockerau"
+ },
+ "48.64829,16.03788": {
+  "km": 38.81,
+  "station": "Stockerau"
+ },
+ "48.64927,16.04751": {
+  "km": 39.72,
+  "station": "Stockerau"
+ }
+}
