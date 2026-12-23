@@ -474,6 +474,32 @@
   .zones-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: .25rem; vertical-align: -2px; opacity: .8; }
   .zones-src { flex-basis: 100%; color: var(--muted); font-size: .68rem; }
   @media (max-width: 760px) { .zones-src { display: none; } .zones-ctl { max-width: 150px; font-size: .7rem; } .zones-ctl select { min-height: 36px; } }
+  /* ===== quick-filter buttons (2026-12-23): one tap filters map + list + charts together ===== */
+  .quick-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .45rem; margin: 0 0 1rem; padding: .55rem .7rem;
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .quick-label { font-size: .76rem; font-weight: 650; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin-right: .2rem; }
+  .qbtn { flex: 0 0 auto; min-height: 40px; padding: 0 .85rem; border-radius: 999px; border: 1px solid var(--border); background: var(--input-bg);
+    color: var(--text); font: inherit; font-size: .86rem; font-weight: 550; cursor: pointer; display: inline-flex; align-items: center; gap: .3rem;
+    white-space: nowrap; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  .qbtn:hover { border-color: var(--accent); }
+  .qbtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 650; }
+  @media (prefers-color-scheme: dark) { .qbtn[aria-pressed="true"] { color: #0f1318; } }
+  .qbtn .q-check { display: none; }
+  .qbtn[aria-pressed="true"] .q-check { display: inline; }
+  .qbtn-primary { border-width: 2px; border-color: var(--accent); font-weight: 650; }
+  .qbtn-reset { border-style: dashed; color: var(--muted); }
+  .qbtn[hidden] { display: none; }
+  .quick-count { margin-left: auto; color: var(--muted); font-size: .8rem; white-space: nowrap; }
+  @media (max-width: 760px) {
+    /* main's overflow-x:hidden would make it the sticky container; clip keeps sticky relative to the viewport */
+    main { overflow-x: clip; }
+    .quick-bar { order: 0; position: sticky; top: 0; z-index: 900; flex-wrap: wrap; gap: .35rem .4rem;
+      margin: -.75rem -.65rem .7rem; padding: .45rem .65rem; border-radius: 0; border-left: 0; border-right: 0; border-top: 0; }
+    .quick-bar::-webkit-scrollbar { display: none; }
+    .quick-label { display: none; }
+    .qbtn { min-height: 44px; font-size: .9rem; padding: 0 .95rem; }
+    .quick-count { display: none; }
+  }
   .region-tag { color: var(--muted); font-size: .72rem; font-weight: 500; white-space: nowrap; }
 </style>
 </head>
@@ -573,6 +599,10 @@
         <label for="underBudget" style="margin:0;font-weight:500">Under €450k only</label>
       </div>
       <div class="check-row">
+        <input type="checkbox" id="lowRenoOnly"/>
+        <label for="lowRenoOnly" style="margin:0;font-weight:500" title="Move-in ready or minor updates only (by the move-in readiness assessment)">Low reno only (ready / minor updates)</label>
+      </div>
+      <div class="check-row">
         <input type="checkbox" id="priceDropped"/>
         <label for="priceDropped" style="margin:0;font-weight:500">Price dropped</label>
       </div>
@@ -643,6 +673,16 @@
     <button type="button" id="drawerDone" class="btn btn-primary btn-block drawer-done">Show results</button>
   </aside>
   <main>
+    <div class="quick-bar" id="quickBar" role="group" aria-label="Quick filters: apply to the map, the list and the charts together">
+      <span class="quick-label">Quick filters</span>
+      <button type="button" class="qbtn qbtn-primary" data-quick="under" aria-pressed="false" title="Hide homes priced over €450,000 on the map, in the list and in the charts"><span class="q-check" aria-hidden="true">✓</span>€ In budget (≤ €450k)</button>
+      <button type="button" class="qbtn" data-quick="hr" aria-pressed="false" title="Only Highly recommended homes"><span class="q-check" aria-hidden="true">✓</span>Highly rec.</button>
+      <button type="button" class="qbtn" data-quick="look" aria-pressed="false" title="Highly recommended + Worth a look"><span class="q-check" aria-hidden="true">✓</span>Worth a look+</button>
+      <button type="button" class="qbtn" data-quick="lowreno" aria-pressed="false" title="Only move-in ready homes or homes needing minor updates"><span class="q-check" aria-hidden="true">✓</span>Low reno</button>
+      <button type="button" class="qbtn" data-quick="top10" aria-pressed="false" title="Only the 10 best-scoring homes among those passing the other filters"><span class="q-check" aria-hidden="true">✓</span>Top 10</button>
+      <button type="button" class="qbtn qbtn-reset" data-quick="reset" hidden title="Clear all filters">✕ Reset</button>
+      <span class="quick-count" id="quickCount" aria-live="polite"></span>
+    </div>
     <section class="picks" id="picksPanel" aria-label="Top picks" hidden>
       <div class="picks-head"><h2>Top picks</h2><span class="picks-sub">Highly recommended family fits · tap a card to focus it</span></div>
       <div class="picks-row" id="picksRow"></div>
@@ -74926,6 +74966,7 @@ function getFilters() {
     favOnly: document.getElementById("favOnly").checked,
     soldOnly: document.getElementById("soldOnly").checked,
     underBudget: document.getElementById("underBudget").checked,
+    lowReno: document.getElementById("lowRenoOnly").checked,
     priceDropped: document.getElementById("priceDropped").checked,
     town: document.getElementById("townSearch").value.trim().toLowerCase(),
     category: document.getElementById("categoryFilter").value,
@@ -74964,6 +75005,7 @@ function filterProps() {
   return PROPERTIES.filter(p => {
     if (p.price_eur != null && p.price_eur > f.maxPrice) return false;
     if (f.underBudget && (p.price_eur == null || p.price_eur > BUDGET)) return false;
+    if (f.lowReno && !(p.move_in_readiness === "ready" || p.move_in_readiness === "minor")) return false;
     if (f.priceDropped && !(Number(p.price_change_eur) < 0)) return false;
     if (f.minRooms > 0 && (p.rooms == null || p.rooms < f.minRooms)) return false;
     if (f.sauna === "yes" && !p.has_sauna) return false;
@@ -75413,7 +75455,7 @@ function refresh() {
 }
 
 document.getElementById("maxPrice").addEventListener("input", refresh);
-["minRooms","saunaFilter","shortlistOnly","hideSold","favOnly","soldOnly","underBudget","priceDropped","townSearch","categoryFilter","typeFilter","finishFilter","heatingFilter","fitFilter","regionFilter","topNFilter","topNQuick"].forEach(id => {
+["minRooms","saunaFilter","shortlistOnly","hideSold","favOnly","soldOnly","underBudget","lowRenoOnly","priceDropped","townSearch","categoryFilter","typeFilter","finishFilter","heatingFilter","fitFilter","regionFilter","topNFilter","topNQuick"].forEach(id => {
   const sync = () => {
     if (id === "topNQuick") document.getElementById("topNFilter").value = document.getElementById("topNQuick").value;
     if (id === "topNFilter" || id === "topNQuick") syncTopNQuick();
@@ -75696,6 +75738,36 @@ document.getElementById("newPill").addEventListener("click", () => {
   document.getElementById("resultsPanel").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
+/* ---- quick-filter buttons (2026-12-23): mirror the Filters panel controls, so both stay in sync ---- */
+(function () {
+  const bar = document.getElementById("quickBar");
+  if (!bar) return;
+  const g = id => document.getElementById(id);
+  bar.addEventListener("click", ev => {
+    const b = ev.target.closest("[data-quick]"); if (!b) return;
+    const k = b.dataset.quick;
+    if (k === "under") { const el = g("underBudget"); el.checked = !el.checked; }
+    else if (k === "hr") { const el = g("fitFilter"); el.value = el.value === "Highly recommended" ? "any" : "Highly recommended"; }
+    else if (k === "look") { const el = g("fitFilter"); el.value = el.value === "atleast" ? "any" : "atleast"; }
+    else if (k === "lowreno") { const el = g("lowRenoOnly"); el.checked = !el.checked; }
+    else if (k === "top10") { setTopN(topNValue() === 10 ? "off" : "10"); }
+    else if (k === "reset") { resetAll(); return; }
+    refresh();
+  });
+})();
+function renderQuickBar(n) {
+  const bar = document.getElementById("quickBar"); if (!bar) return;
+  const f = getFilters();
+  const on = { under: f.underBudget, hr: f.fit === "Highly recommended", look: f.fit === "atleast", lowreno: f.lowReno, top10: f.topN === 10 };
+  bar.querySelectorAll("[data-quick]").forEach(b => {
+    const k = b.dataset.quick;
+    if (k in on) b.setAttribute("aria-pressed", on[k] ? "true" : "false");
+    if (k === "reset") b.hidden = activeFilterCount() === 0 && !f.town;
+  });
+  const c = document.getElementById("quickCount");
+  if (c) c.textContent = n + " of " + PROPERTIES.length + " listings";
+}
+
 /* ---- filter definitions (reset, count, URL state) ---- */
 const FILTER_DEFS = [
   { id: "townSearch", key: "q", def: "" },
@@ -75709,6 +75781,7 @@ const FILTER_DEFS = [
   { id: "favOnly", key: "fav", def: false, check: true },
   { id: "soldOnly", key: "gone", def: false, check: true },
   { id: "underBudget", key: "under", def: false, check: true },
+  { id: "lowRenoOnly", key: "lowreno", def: false, check: true },
   { id: "priceDropped", key: "drop", def: false, check: true },
   { id: "typeFilter", key: "type", def: "all" },
   { id: "categoryFilter", key: "cat", def: "all" },
@@ -75837,6 +75910,7 @@ function afterRefresh(filtered) {
   document.getElementById("resultCount").textContent = `${n} of ${PROPERTIES.length} listings`;
   syncSortSelect();
   renderKpis();
+  renderQuickBar(n);
   renderNewPill();
   updateCompareUI();
   if (typeof afterRefreshExtra === "function") afterRefreshExtra(filtered);
