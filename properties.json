@@ -46329,7 +46329,50 @@
         "at": "2026-12-23"
       }
     ],
-    "price_changed_at": "2026-12-23"
+    "price_changed_at": "2026-12-23",
+    "fit_score": 50,
+    "fit_label": "Not recommended",
+    "fit_components": {
+      "cost": 29.5,
+      "pt": 6.6,
+      "drive": 3.2,
+      "living": 5.4,
+      "garden": 7.0,
+      "storage": 3.5,
+      "ready": 2.5,
+      "room5": 0,
+      "sauna": 0,
+      "penalty": -8
+    },
+    "rooms_ok": null,
+    "rec_summary": "Weak fit (50/100): Low overall cost (est. €327k–€392k incl. renovation); Spacious (143 m² living); Room count unknown — check before viewing.",
+    "rec_strengths": [
+      "Low overall cost (est. €327k–€392k incl. renovation)",
+      "Spacious (143 m² living)",
+      "Large garden (est. ~8494 m²)",
+      "Cellar mentioned"
+    ],
+    "rec_weaknesses": [
+      "Room count unknown — check before viewing",
+      "Renovation needed before moving in (renovierungsbed)"
+    ],
+    "rec_opportunities": [
+      "Price already cut by €110k: seller may negotiate",
+      "Renovate to own taste; NÖ/federal renovation subsidies (e.g. Sanierungsbonus, heating replacement) may reduce cost",
+      "Big plot: room for play area, garden shed or extension"
+    ],
+    "reno_estimate_low": 65000,
+    "reno_estimate_high": 130000,
+    "total_cost_low": 327183,
+    "total_cost_high": 392183,
+    "operating_monthly_est": 407,
+    "operating_note": "Est. ~€407/month: BK €150 (assumed, not in listing) + heating ~€257 (HWB 180 assumed, Unknown). Estimate.",
+    "has_cellar": "yes",
+    "garden_est_m2": 8494,
+    "move_in_readiness": "renovation",
+    "move_in_note": "renovierungsbed",
+    "fit_scored_at": "2026-12-23",
+    "reno_basis": "pre-1970 or HWB F/G: substantial renovation €450–900/m²"
   },
   {
     "id": "MF174",
