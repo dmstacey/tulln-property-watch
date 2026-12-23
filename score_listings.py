@@ -24,6 +24,24 @@ x1.5 inside the cost component of the score only (displayed renovation/total-cos
   storage 3.5 cellar named 3.5; other storage only (Dachboden, Abstellraum, Schuppen, Garage) 1.7
   5th room 3.5  rooms >= 5
   sauna 2.6
+2026-12-23: owner favours locations near Bahnhof Tullnerfeld or Bahnhof Tulln an der Donau (friends live
+  there; good train connections to Vienna) -> new "tulln_station" component 9, all other components
+  scaled x0.91 (full-gut penalty -12 unchanged). Sum of maxima stays 100; cost stays the largest.
+  tulln_station 9  straight-line (haversine) km from the listing's lat/lon to the nearer of
+              Bahnhof Tullnerfeld (48.2945, 15.9960) and Bahnhof Tulln an der Donau (48.3274, 16.0648),
+              OpenStreetMap station positions. Share of 9: <= 3 km 100%; 3-8 km -> 65%; 8-15 km -> 20%;
+              15-20 km -> 0% (linear within each band); > 20 km or no coordinates 0%.
+  cost 31     effective cost = all-in price + 1.5 x renovation midpoint + 10 years of
+              operating costs (BK + heating). <= EUR 420k -> 31, >= EUR 700k -> 0, linear.
+  commute 16.7  PT to the 8th district 10.3 (<=55 min full, >=110 min zero)
+              car to the 21st district 6.4 (<=20 min full, >=55 min zero)
+  ready 22.7  move-in readiness (see readiness())
+  space 11.9  living m2 5.5 (<=90 zero, >=150 full); estimated garden 6.4
+  storage 3.2 cellar named 3.2; other storage only 1.6
+  5th room 3.2  rooms >= 5
+  sauna 2.3
+Previous weights (2026-12-07 .. 2026-12-23):
+  sauna 2.6
 Penalties: rooms < 4 -> -25; rooms unknown -> -8; not a family-home type -> -15; full gut -12.
 Condition-keyword fixes (2026-12-07): willhaben's "Bautyp Neubau" field is not a condition, so it no
   longer counts as move-in ready; "sehr gut" only counts when it describes the condition (Zustand
@@ -69,7 +87,41 @@ FIELDS = ["fit_score", "fit_label", "fit_components", "rooms_ok", "rec_summary",
           "rec_weaknesses", "rec_opportunities", "reno_estimate_low", "reno_estimate_high",
           "total_cost_low", "total_cost_high", "operating_monthly_est", "operating_note",
           "has_cellar", "garden_est_m2", "move_in_readiness", "move_in_note", "fit_scored_at"]
-MAX = {"cost": 34, "pt": 11.3, "drive": 7, "ready": 25, "living": 6.1, "garden": 7, "storage": 3.5, "room5": 3.5, "sauna": 2.6}
+MAX = {"cost": 31, "pt": 10.3, "drive": 6.4, "ready": 22.7, "living": 5.5, "garden": 6.4, "storage": 3.2, "room5": 3.2, "sauna": 2.3,
+       "tulln_station": 9}
+# 2026-12-23: proximity to Bahnhof Tullnerfeld / Bahnhof Tulln an der Donau (OpenStreetMap station coordinates)
+TULLN_STATIONS = {"Tullnerfeld": (48.2945, 15.9960), "Tulln an der Donau": (48.3274, 16.0648)}
+# (km, share) knots; linear between knots
+STATION_CURVE = [(3.0, 1.0), (8.0, 0.65), (15.0, 0.20), (20.0, 0.0)]
+
+def haversine_km(lat1, lon1, lat2, lon2):
+    import math
+    r = 6371.0088
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = p2 - p1, math.radians(lon2 - lon1)
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(math.sqrt(h))
+
+def station_distance(p):
+    """(km to the nearer Tulln station, station name) or (None, None) without coordinates."""
+    try:
+        lat, lon = float(p.get("lat")), float(p.get("lon"))
+    except (TypeError, ValueError):
+        return None, None
+    best = min((haversine_km(lat, lon, a, b), n) for n, (a, b) in TULLN_STATIONS.items())
+    return best[0], best[1]
+
+def station_frac(km):
+    if km is None:
+        return 0.0
+    prev_km, prev_f = 0.0, 1.0
+    for k, f in STATION_CURVE:
+        if km <= k:
+            if k == prev_km:
+                return f
+            return prev_f + (f - prev_f) * (km - prev_km) / (k - prev_km) if km > prev_km else prev_f
+        prev_km, prev_f = k, f
+    return 0.0
 GUT_PENALTY = -12
 # 2026-12-07: share of MAX['ready'] per readiness level (before: ready 1.0, minor .75, belagsfertig .5,
 # partial .45, renovation .2, gut 0; "unknown" = level inferred only from year built / energy class)
@@ -297,6 +349,8 @@ def score_one(p):
     comp["ready"] = round(MAX["ready"] * READY_FRAC.get(rlev, rfrac), 1)
     comp["room5"] = MAX["room5"] if rooms and rooms >= 5 else 0
     comp["sauna"] = MAX["sauna"] if p.get("has_sauna") else 0
+    st_km, st_name = station_distance(p)
+    comp["tulln_station"] = round(MAX["tulln_station"] * station_frac(st_km), 1)
     pen = 0
     if rooms is None:
         pen -= 8
@@ -332,6 +386,10 @@ def score_one(p):
     elif c == "no": W.append("No cellar")
     else: W.append("Cellar unknown")
     if p.get("has_sauna"): S.append("Sauna")
+    if st_km is not None and st_km <= 8:
+        S.append(f"Near Tulln / Tullnerfeld station (~{st_km:.1f} km to Bahnhof {st_name})")
+    elif st_km is not None and st_km <= 15:
+        S.append(f"Short drive to Tulln / Tullnerfeld station (~{st_km:.1f} km to Bahnhof {st_name})")
     if not family: W.append(f"Type {typ or 'unknown'} is not a plain family home")
     if rlev == "ready": S.append(f"Move-in ready ({rwhy})")
     elif rlev == "minor": S.append(f"Close to move-in ready: minor updates only ({rwhy})")
